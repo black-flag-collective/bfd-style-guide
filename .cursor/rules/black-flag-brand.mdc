@@ -1,8 +1,8 @@
-# Black Flag Design Brand Guidelines
+# BFD Brand Guidelines
 
 > **Playful. Confident. Clear.**
 
-This document defines the visual identity system for Black Flag Design. All implementations MUST follow these specifications exactly.
+This document defines the visual identity system for BFD. All implementations MUST follow these specifications exactly.
 
 ---
 
@@ -10,9 +10,9 @@ This document defines the visual identity system for Black Flag Design. All impl
 
 ### Tagline
 
-**"Software so good you can't help but smile."**
+**"Business design for what comes next."**
 
-This tagline embodies our mission — building software that delights through quality and craft. The smile is earned, not manufactured.
+Use current BFD Studio copy from https://bfd.studio as the brand reference.
 
 ### Tone & Voice
 
@@ -78,7 +78,7 @@ BFD uses a compact type scale. Hierarchy is achieved through weight and tracking
 
 1. **Hierarchy through weight and tracking** — h2 and h3 differ more by weight (400 vs 500) than by size
 2. **Only Captions are uppercase** — Everything else is sentence case
-3. **Brand name is Title Case:** "Black Flag Design" (never "black flag design" or "BLACK FLAG DESIGN")
+3. **Company name:** BFD. Keep these three letters uppercase.
 4. **Tight negative tracking** on headings (-0.02em to -0.01em) for a confident feel
 5. **Colors:** Light backgrounds → `#171717` (bf-text). Dark backgrounds → `#F2F2F2` (bf-dark-text)
 
@@ -189,28 +189,13 @@ Never use fully rounded (`rounded-full`) on containers. Reserve it for avatars a
 
 ## Logo System
 
-### The Mark
+The company is BFD; the wordmark is the only mark. Never use the flag, ensign, full-name lockup, character mark or the name Black Flag as the company name. Historical flag-first packs are retired.
 
-The Black Flag Design mark is 6 horizontal bars + a canton (solid rectangle, upper-right). Aspect ratio: **2:1** (280×140 viewBox).
+Use the official artwork from https://bfd.studio: `https://bfd.studio/assets/brand/bfd-dark.svg`, `bfd-light.svg`, and `https://bfd.studio/favicon.svg`. Local copies are `public/logos/bfd-dark.svg`, `public/logos/bfd-light.svg`, and `public/favicon.svg`.
 
-| Variant | File | Usage |
-|---------|------|-------|
-| **Dark** | `public/logos/mark-dark.svg` | Light backgrounds (`#171717` fill) |
-| **Light** | `public/logos/mark-light.svg` | Dark backgrounds (`#F2F2F2` fill) |
+Use the dark wordmark on light backgrounds and the light wordmark on dark backgrounds. Preserve the natural 2097:700 aspect ratio at every size, including compact navigation. Never redraw, crop or substitute a separate symbol.
 
-### Logo Rules
-
-- Minimum size: **24×12 pixels** (preserve legibility of 6 bars)
-- Clear space: At least 1x mark height on all sides
-- Never stretch, rotate, or add effects (drop shadow, glow, etc.)
-- The canton is always upper-right — never mirror the mark
-
-### Favicons
-
-| File | Usage |
-|------|-------|
-| `public/favicon.svg` | Browser tab (dark variant) |
-| `public/favicon-white.svg` | Dark-mode browser tab (light variant) |
+Studio branding uses Montserrat, ink #18181B on #F4F4F5, with editorial accents #2759D6, #EE6950 and #EAC74D. Product status colors remain semantic UI tokens, not alternative branding. Current token values are defined in `src/styles/global.css`.
 
 ---
 

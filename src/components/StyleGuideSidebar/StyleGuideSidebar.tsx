@@ -4,7 +4,6 @@ import {
   IconBolt,
   IconBuilding,
   IconCompass,
-  IconFlag,
   IconForms,
   IconLayoutGrid,
   IconLayersIntersect,
@@ -18,10 +17,6 @@ import {
   IconX,
 } from "@tabler/icons-react";
 
-function cn(...classes: Array<string | false | null | undefined>) {
-  return classes.filter(Boolean).join(" ");
-}
-
 function useIsDesktop() {
   return useSyncExternalStore(
     (cb) => {
@@ -34,10 +29,10 @@ function useIsDesktop() {
   );
 }
 
-type SidebarIcon = typeof IconFlag;
+type SidebarIcon = typeof IconTypography;
 
 const sectionItems: Array<{ name: string; icon: SidebarIcon; href: string }> = [
-  { name: "Logo", icon: IconFlag, href: "#logo" },
+  { name: "Logo", icon: IconTypography, href: "#logo" },
   { name: "Colors", icon: IconPalette, href: "#colors" },
   { name: "Typography", icon: IconTypography, href: "#typography" },
   { name: "Motion", icon: IconPlayerPlay, href: "#motion" },
@@ -102,7 +97,7 @@ function SidebarNavigation({
               background: active
                 ? "linear-gradient(to bottom, #fafafa, #ececec)"
                 : "transparent",
-              color: active ? "#171717" : "rgba(23,23,23,0.55)",
+              color: active ? "#18181B" : "rgba(23,23,23,0.55)",
               boxShadow: active
                 ? "inset 0 1px 0 rgba(255,255,255,0.8)"
                 : "none",
@@ -132,7 +127,7 @@ function SidebarNavigation({
                 transform: "translateY(-50%)",
                 width: 3,
                 borderRadius: "0 9999px 9999px 0",
-                background: "#171717",
+                background: "#18181B",
                 height: active ? 16 : 0,
                 opacity: active ? 1 : 0,
                 transition: "all 200ms ease",
@@ -161,7 +156,7 @@ function SidebarNavigation({
                   padding: "4px 8px",
                   fontSize: 12,
                   fontWeight: 500,
-                  color: "#171717",
+                  color: "#18181B",
                   opacity: 0,
                   boxShadow: "0 1px 2px 0 rgba(0,0,0,0.05)",
                   transition: "opacity 150ms ease",
@@ -178,7 +173,7 @@ function SidebarNavigation({
   );
 }
 
-function SidebarCharacterMark({ expanded }: { expanded: boolean }) {
+function SidebarDivider() {
   return (
     <div
       style={{
@@ -244,7 +239,7 @@ export function StyleGuideSidebar({
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
-        {/* Logo zone — crossfade flag mark ↔ BFD wordmark */}
+        {/* Logo zone — BFD wordmark at compact and expanded sizes */}
         <div
           style={{
             display: "flex",
@@ -267,7 +262,7 @@ export function StyleGuideSidebar({
                 pointerEvents: isHovered ? "none" : "auto",
               }}
             >
-              <img src="/logos/mark-dark.svg" alt="Black Flag ensign" style={{ height: 26, width: "auto" }} />
+              <img src="/logos/bfd-dark.svg" alt="BFD" style={{ width: 32, height: "auto" }} />
             </div>
             {/* BFD wordmark — expanded */}
             <div
@@ -290,7 +285,7 @@ export function StyleGuideSidebar({
           activeIndex={activeIndex}
           onItemClick={setActiveIndex}
         />
-        <SidebarCharacterMark expanded={isHovered} />
+        <SidebarDivider />
       </div>
     );
   }
@@ -359,7 +354,7 @@ export function StyleGuideSidebar({
           activeIndex={activeIndex}
           onItemClick={setActiveIndex}
         />
-        <SidebarCharacterMark expanded={true} />
+        <SidebarDivider />
       </div>
     </>
   );

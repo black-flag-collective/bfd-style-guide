@@ -20,9 +20,7 @@ function CursorIcon({ size = 12 }: { size?: number }) {
 
 function BlackFlagIcon({ size = 12 }: { size?: number }) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
-      <path d="M4 2v20M4 4h12l-3 4 3 4H4" />
-    </svg>
+    <img src="/logos/bfd-dark.svg" alt="BFD" width={size} height={size * 700 / 2097} />
   );
 }
 

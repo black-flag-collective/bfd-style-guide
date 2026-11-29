@@ -38,15 +38,15 @@ const tabBase: CSSProperties = {
 const tabActive: CSSProperties = {
   border: "1px solid #D4D4D8",
   background: "#FFFFFF",
-  color: "#171717",
+  color: "#18181B",
   boxShadow: "0 1px 3px rgba(0,0,0,0.06)",
 };
 
 const bezel: CSSProperties = {
   borderRadius: 12,
-  border: "3px solid #171717",
+  border: "3px solid #18181B",
   overflow: "hidden",
-  background: "#171717",
+  background: "#18181B",
   padding: 4,
 };
 
@@ -170,8 +170,8 @@ function MobileBezel({
         style={{
           width: 375,
           borderRadius: 32,
-          border: "3px solid #171717",
-          background: "#171717",
+          border: "3px solid #18181B",
+          background: "#18181B",
           padding: "12px 6px",
           position: "relative",
         }}

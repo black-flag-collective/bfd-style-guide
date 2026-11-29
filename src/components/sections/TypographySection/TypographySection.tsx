@@ -79,7 +79,7 @@ const weightShowcase = [
 
 const theme = {
   bg: "bg-bf-bg border-t-4 border-bf-cobalt",
-  text: "#171717",
+  text: "#18181B",
   muted: "#71717A",
   border: "border-bf-border/30",
   labelBg: "bg-bf-surface",

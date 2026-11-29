@@ -1,6 +1,6 @@
-# Black Flag Design Style Guide
+# BFD Style Guide
 
-Brand guidelines for Black Flag Design. Static site built with Astro 5 and React, deployed to Cloudflare Pages.
+Brand guidelines for BFD. Static site built with Astro 5 and React, deployed to Cloudflare Pages.
 
 ## URLs
 
@@ -77,7 +77,7 @@ bfd-style-guide/
 
 | Role | Hex | Token | Usage |
 |------|-----|-------|-------|
-| Ink | `#171717` | `--bf-text` | Primary text and dark logo |
+| Ink | `#18181B` | `--bf-text` | Primary text and dark logo |
 | Paper | `#F4F4F5` | `--bf-bg` | Page canvas |
 | Card | `#FAFAFA` | `--bf-paper` | Reading surfaces and cards |
 | Border | `#D4D4D8` | `--bf-border` | Rules and structure |
@@ -88,7 +88,7 @@ bfd-style-guide/
 
 The [current BFD site](https://bfd.studio/) also uses a print palette for editorial artwork: blue `#2759D6`, coral `#EE6950`, yellow `#EAC74D`, and pale blue wash `#E5EAF5`. Use the `--bf-print-*` tokens for illustration and occasional editorial accents. Do not use them in place of product status colors.
 
-The site combines bold type, a few lively print-color shapes, hand-drawn lines, and the established BFD marks. Carry that character into small, useful app details: a colored illustration in an empty state, a compact mark beside a project, or a restrained accent on a selected card. Keep controls, data, and status legible. Preserve the logo artwork in this guide; adjust its surface, size, and surrounding space when a product screen needs stronger recognition.
+The site combines bold type, a few lively print-color shapes, hand-drawn lines, and the official BFD wordmark. Carry that character into small, useful app details: a colored illustration in an empty state, a compact mark beside a project, or a restrained accent on a selected card. Keep controls, data, and status legible. Preserve the logo artwork in this guide; adjust its surface, size, and surrounding space when a product screen needs stronger recognition.
 
 ## Typography
 
@@ -106,3 +106,7 @@ Agora is a shared workspace, not a generic dashboard. Home opens directly on pro
 Do not hide a useful record behind a label that describes a database event. Use the person's action and the project it affected. Keep missing owners, stale sources, and incomplete checks visible in plain words. At mobile widths, keep navigation, context, and primary actions available rather than relying on hover. Storybook states should cover ready, loading, empty, error, and narrow-screen views.
 
 Optional detail uses disclosure. Keep the selected secondary view visible and preserve its URL when opening a drawer. Do not remove capabilities to simplify a screen. On refresh, keep the current records and user input visible; reserve skeletons for the first load. Storybook should cover ready, loading, refreshing, empty, failed, long-content, keyboard, and narrow-screen states. Guide section headings help readers browse this document; they are not a pattern for app page banners.
+
+## Standing brand rule
+
+The company is BFD; the wordmark is the only mark. Never use the flag, ensign, full-name lockup, character mark or the name Black Flag as the company name. The reference is https://bfd.studio, with official dark/light wordmarks and favicon. Historical brand packs are retired, not alternative guidance.

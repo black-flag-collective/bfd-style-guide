@@ -76,7 +76,7 @@ These are set on the `black-flag-collective/bfd-style-guide` repository:
 | Secret | What It Is | Where It Comes From |
 |--------|-----------|---------------------|
 | `CLOUDFLARE_API_TOKEN` | Scoped Cloudflare API token (Pages Write, Account Settings Read) | 1Password "BFD Automation" item "BFD Style Guide Cloudflare Pages deploy token (OS-647)", field `credential` |
-| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account ID | Black Flag Design account `0c4626f42b59ae6fcf7af5c6e71665a4` |
+| `CLOUDFLARE_ACCOUNT_ID` | Cloudflare account ID | BFD account `0c4626f42b59ae6fcf7af5c6e71665a4` |
 
 **To update secrets** (e.g., after key rotation):
 

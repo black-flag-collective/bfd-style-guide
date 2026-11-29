@@ -137,9 +137,9 @@ export function NavigationSection() {
                         <div style={{ height: "100%", background: "#FFFFFF", position: "relative" }}>
                           <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: 52, padding: "0 16px", borderBottom: "1px solid #D4D4D8" }}>
                             <button aria-label={mobileMenuOpen ? "Close example navigation" : "Open example navigation"} aria-expanded={mobileMenuOpen} onClick={() => setMobileMenuOpen(!mobileMenuOpen)} style={{ cursor: "pointer", background: "none", border: "none", padding: 8, minWidth: 40, minHeight: 40 }}>
-                              <img src="/logos/mark-dark.svg" alt="" style={{ height: 24, width: "auto" }} />
+                              <img src="/logos/bfd-dark.svg" alt="" style={{ width: 40, height: "auto" }} />
                             </button>
-                            <span style={{ fontSize: 13, fontWeight: 600, color: "#171717" }}>
+                            <span style={{ fontSize: 13, fontWeight: 600, color: "#18181B" }}>
                               {sidebarItems[activeSidebarItem]?.label ?? "Logo"}
                             </span>
                             <div style={{ width: 24 }} />
@@ -179,12 +179,12 @@ export function NavigationSection() {
                                             display: "flex", alignItems: "center", width: "100%", borderRadius: 7, padding: "7px 10px", gap: 10, justifyContent: "flex-start", fontSize: 12, fontWeight: 500, position: "relative",
                                             border: isActive ? "1px solid #c4c4c4" : "1px solid transparent",
                                             background: isActive ? "linear-gradient(to bottom, #fafafa, #ececec)" : "transparent",
-                                            color: isActive ? "#171717" : "rgba(23,23,23,0.55)",
+                                            color: isActive ? "#18181B" : "rgba(23,23,23,0.55)",
                                             boxShadow: isActive ? "inset 0 1px 0 rgba(255,255,255,0.8)" : "none",
                                             transition: "all 200ms ease", cursor: "pointer",
                                           }}
                                         >
-                                          <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 2.5, borderRadius: "0 9999px 9999px 0", background: "#171717", height: isActive ? 12 : 0, opacity: isActive ? 1 : 0, transition: "all 200ms ease" }} />
+                                          <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 2.5, borderRadius: "0 9999px 9999px 0", background: "#18181B", height: isActive ? 12 : 0, opacity: isActive ? 1 : 0, transition: "all 200ms ease" }} />
                                           <IconComponent size={15} stroke={1.75} style={{ flexShrink: 0 }} />
                                           <span style={{ whiteSpace: "nowrap" }}>{item.label}</span>
                                         </button>
@@ -221,7 +221,7 @@ export function NavigationSection() {
                           <div style={{ display: "flex", alignItems: "center", height: 60, padding: "0 10px", flexShrink: 0, justifyContent: isTablet ? "center" : "flex-start" }}>
                             <div style={{ position: "relative", display: "flex", alignItems: "center", height: 36 }}>
                               <div style={{ opacity: isTablet ? 1 : 0, position: isTablet ? "relative" : "absolute", left: 0, pointerEvents: isTablet ? "auto" : "none" }}>
-                                <img src="/logos/mark-dark.svg" alt="" style={{ height: 26, width: "auto" }} />
+                                <img src="/logos/bfd-dark.svg" alt="" style={{ width: 40, height: "auto" }} />
                               </div>
                               <div style={{ opacity: isTablet ? 0 : 1, position: isTablet ? "absolute" : "relative", left: 0, pointerEvents: isTablet ? "none" : "auto" }}>
                                 <img src="/logos/bfd-dark.svg" alt="" style={{ height: 22, width: "auto" }} />
@@ -245,12 +245,12 @@ export function NavigationSection() {
                                     fontSize: 13, fontWeight: 500, position: "relative",
                                     border: isActive ? "1px solid #c4c4c4" : "1px solid transparent",
                                     background: isActive ? "linear-gradient(to bottom, #fafafa, #ececec)" : "transparent",
-                                    color: isActive ? "#171717" : "rgba(23,23,23,0.55)",
+                                    color: isActive ? "#18181B" : "rgba(23,23,23,0.55)",
                                     boxShadow: isActive ? "inset 0 1px 0 rgba(255,255,255,0.8)" : "none",
                                     transition: "all 200ms ease", cursor: "pointer",
                                   }}
                                 >
-                                  <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 3, borderRadius: "0 9999px 9999px 0", background: "#171717", height: isActive ? 14 : 0, opacity: isActive ? 1 : 0, transition: "all 200ms ease" }} />
+                                  <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 3, borderRadius: "0 9999px 9999px 0", background: "#18181B", height: isActive ? 14 : 0, opacity: isActive ? 1 : 0, transition: "all 200ms ease" }} />
                                   <IconComponent size={18} stroke={1.75} style={{ flexShrink: 0 }} />
                                   {showLabel && <span style={{ whiteSpace: "nowrap", overflow: "hidden" }}>{item.label}</span>}
                                 </button>
@@ -261,7 +261,7 @@ export function NavigationSection() {
                         </div>
                         <div style={{ flex: 1, display: "flex", flexDirection: "column", minWidth: 0 }}>
                           <div style={{ height: 48, display: "flex", alignItems: "center", padding: "0 16px", borderBottom: "2px solid #D4D4D8", background: "#FAFAFA" }}>
-                            <span style={{ fontSize: 14, fontWeight: 600, color: "#171717" }}>
+                            <span style={{ fontSize: 14, fontWeight: 600, color: "#18181B" }}>
                               {sidebarItems[activeSidebarItem]?.label ?? "Logo"}
                             </span>
                           </div>
@@ -302,7 +302,7 @@ export function NavigationSection() {
                       ? [
                           ["Width", "w-16 (64 px) · permanently collapsed"],
                           ["Hover expand", "Never; sidebar width is stable"],
-                          ["Logo", "mark-dark.svg · h-8 · centered"],
+                          ["Logo", "bfd-dark.svg · w-8 · natural ratio"],
                           ["Trigger", "Tap icon to navigate (no expand)"],
                           ["Active state", "Same gradient + accent bar as desktop"],
                           ["Frame bg", "Same chrome gradient as desktop"],
@@ -397,7 +397,7 @@ export function NavigationSection() {
                               </span>
                               <ChevronRight size={12} strokeWidth={2} className="text-bf-border" />
                               <span className="hover:text-bf-text cursor-pointer transition-colors">
-                                Black Flag
+                                BFD
                               </span>
                               <ChevronRight size={12} strokeWidth={2} className="text-bf-border" />
                               <span className="text-bf-text">Foundry</span>
@@ -511,8 +511,8 @@ export function NavigationSection() {
                           onClick={() => setActiveDetailTab(i)}
                           className={`px-3 py-1.5 text-sm font-medium rounded-md transition-all duration-200 whitespace-nowrap flex-shrink-0 border ${
                             activeDetailTab === i
-                              ? "border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_3px_rgba(0,0,0,0.06),0_1px_2px_rgba(0,0,0,0.04)]"
-                              : "border-transparent text-[#171717]/50 hover:bg-white/60 hover:text-[#171717]"
+                              ? "border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_3px_rgba(0,0,0,0.06),0_1px_2px_rgba(0,0,0,0.04)]"
+                              : "border-transparent text-[#18181B]/50 hover:bg-white/60 hover:text-[#18181B]"
                           }`}
                         >
                           {tab}
@@ -540,8 +540,8 @@ export function NavigationSection() {
                           onClick={() => setActiveSettingsTab(i)}
                           className={`px-3 py-1.5 text-sm font-medium rounded-md transition-all duration-200 whitespace-nowrap border ${
                             activeSettingsTab === i
-                              ? "border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_3px_rgba(0,0,0,0.06),0_1px_2px_rgba(0,0,0,0.04)]"
-                              : "border-transparent text-[#171717]/50 hover:bg-white/60 hover:text-[#171717]"
+                              ? "border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_3px_rgba(0,0,0,0.06),0_1px_2px_rgba(0,0,0,0.04)]"
+                              : "border-transparent text-[#18181B]/50 hover:bg-white/60 hover:text-[#18181B]"
                           }`}
                         >
                           {tab}
@@ -568,8 +568,8 @@ export function NavigationSection() {
                       ["Active bg", "bg-white"],
                       ["Active border", "border-[#D4D4D8]"],
                       ["Active shadow", "0 1px 3px rgba(0,0,0,0.06)"],
-                      ["Active text", "text-[#171717]"],
-                      ["Inactive text", "text-[#171717]/50"],
+                      ["Active text", "text-[#18181B]"],
+                      ["Inactive text", "text-[#18181B]/50"],
                       ["Hover", "hover:bg-white/60"],
                       ["Radius", "rounded-md"],
                       ["Padding", "px-3 py-1.5"],
@@ -613,7 +613,7 @@ export function NavigationSection() {
                             settingsTabItems.length
                         )
                       }
-                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[#171717]/40 transition-colors hover:bg-white/60 hover:text-[#171717]"
+                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[#18181B]/40 transition-colors hover:bg-white/60 hover:text-[#18181B]"
                     >
                       <ChevronLeft size={14} strokeWidth={2} />
                     </button>
@@ -635,7 +635,7 @@ export function NavigationSection() {
                               whiteSpace: "nowrap",
                               border: isActive ? "1px solid #D4D4D8" : "1px solid transparent",
                               background: isActive ? "#fff" : "transparent",
-                              color: isActive ? "#171717" : "rgba(23,23,23,0.45)",
+                              color: isActive ? "#18181B" : "rgba(23,23,23,0.45)",
                               boxShadow: isActive ? "0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)" : "none",
                               cursor: "pointer",
                               transition: "all 150ms ease",
@@ -652,7 +652,7 @@ export function NavigationSection() {
                           (activeSettingsTab + 1) % settingsTabItems.length
                         )
                       }
-                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[#171717]/40 transition-colors hover:bg-white/60 hover:text-[#171717]"
+                      className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md text-[#18181B]/40 transition-colors hover:bg-white/60 hover:text-[#18181B]"
                     >
                       <ChevronRight size={14} strokeWidth={2} />
                     </button>
@@ -722,8 +722,8 @@ export function NavigationSection() {
                             borderRadius: 6,
                             whiteSpace: "nowrap",
                             flexShrink: 0,
-                            border: activeFilterTab === i ? "1px solid #171717" : "1px solid #D4D4D8",
-                            background: activeFilterTab === i ? "#171717" : "#fff",
+                            border: activeFilterTab === i ? "1px solid #18181B" : "1px solid #D4D4D8",
+                            background: activeFilterTab === i ? "#18181B" : "#fff",
                             color: activeFilterTab === i ? "#fff" : "#71717A",
                             cursor: "pointer",
                             transition: "all 150ms ease",
@@ -787,7 +787,7 @@ export function NavigationSection() {
                               whiteSpace: "nowrap",
                               border: activeRange === i ? "1px solid #D4D4D8" : "1px solid transparent",
                               background: activeRange === i ? "#fff" : "transparent",
-                              color: activeRange === i ? "#171717" : "rgba(23,23,23,0.45)",
+                              color: activeRange === i ? "#18181B" : "rgba(23,23,23,0.45)",
                               boxShadow: activeRange === i ? "0 1px 2px rgba(0,0,0,0.05)" : "none",
                               cursor: "pointer",
                               transition: "all 150ms ease",
@@ -811,7 +811,7 @@ export function NavigationSection() {
                               whiteSpace: "nowrap",
                               border: activeIpodFace === i ? "1px solid #D4D4D8" : "1px solid transparent",
                               background: activeIpodFace === i ? "#fff" : "transparent",
-                              color: activeIpodFace === i ? "#171717" : "rgba(23,23,23,0.5)",
+                              color: activeIpodFace === i ? "#18181B" : "rgba(23,23,23,0.5)",
                               boxShadow: activeIpodFace === i ? "0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)" : "none",
                               cursor: "pointer",
                               transition: "all 200ms ease",
@@ -934,8 +934,8 @@ export function NavigationSection() {
                               whiteSpace: "nowrap",
                               background: "transparent",
                               border: "none",
-                              borderBottom: isActive ? "2px solid #171717" : "2px solid transparent",
-                              color: isActive ? "#171717" : "rgba(23,23,23,0.4)",
+                              borderBottom: isActive ? "2px solid #18181B" : "2px solid transparent",
+                              color: isActive ? "#18181B" : "rgba(23,23,23,0.4)",
                               cursor: "pointer",
                               transition: "color 150ms ease, border-color 150ms ease",
                               marginBottom: -1,
@@ -974,8 +974,8 @@ export function NavigationSection() {
                               whiteSpace: "nowrap",
                               background: "transparent",
                               border: "none",
-                              borderBottom: isActive ? "2px solid #171717" : "2px solid transparent",
-                              color: isActive ? "#171717" : "rgba(23,23,23,0.4)",
+                              borderBottom: isActive ? "2px solid #18181B" : "2px solid transparent",
+                              color: isActive ? "#18181B" : "rgba(23,23,23,0.4)",
                               cursor: "pointer",
                               transition: "color 150ms ease, border-color 150ms ease",
                               marginBottom: -1,
@@ -1083,7 +1083,7 @@ export function NavigationSection() {
                     },
                   ].map((tier) => (
                     <div key={tier.tier} className="flex items-start gap-4">
-                      <div className="w-8 h-8 rounded-lg bg-[#171717] text-white flex items-center justify-center text-xs font-bold flex-shrink-0">
+                      <div className="w-8 h-8 rounded-lg bg-[#18181B] text-white flex items-center justify-center text-xs font-bold flex-shrink-0">
                         {tier.tier}
                       </div>
                       <div className="flex-1 min-w-0">
@@ -1138,14 +1138,14 @@ export function NavigationSection() {
                       </span>
                       <ChevronRight size={11} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
                       <span style={{ fontSize: 13, color: "rgba(23,23,23,0.45)", cursor: "pointer" }}>
-                        Black Flag Design
+                        BFD
                       </span>
                       <ChevronRight size={11} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
                       <span style={{ fontSize: 13, color: "rgba(23,23,23,0.45)", cursor: "pointer" }}>
                         Foundry
                       </span>
                       <ChevronRight size={11} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
-                      <span style={{ fontSize: 13, fontWeight: 600, color: "#171717" }}>
+                      <span style={{ fontSize: 13, fontWeight: 600, color: "#18181B" }}>
                         Events
                       </span>
                     </div>
@@ -1175,7 +1175,7 @@ export function NavigationSection() {
                     <ChevronRight size={10} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
                     <span style={{ fontSize: 12, color: "rgba(23,23,23,0.45)" }}>Acme Corp</span>
                     <ChevronRight size={10} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
-                    <span style={{ fontSize: 12, fontWeight: 600, color: "#171717" }}>Project Alpha</span>
+                    <span style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>Project Alpha</span>
                   </div>
 
                   {/* Settings with vendor logo */}
@@ -1192,7 +1192,7 @@ export function NavigationSection() {
                     <ChevronRight size={10} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
                     <span style={{ fontSize: 12, color: "rgba(23,23,23,0.45)" }}>Vendors</span>
                     <ChevronRight size={10} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
-                    <span style={{ display: "inline-flex", alignItems: "center", gap: 4, fontSize: 12, fontWeight: 600, color: "#171717" }}>
+                    <span style={{ display: "inline-flex", alignItems: "center", gap: 4, fontSize: 12, fontWeight: 600, color: "#18181B" }}>
                       <GitHubDark size={13} />
                       GitHub
                     </span>
@@ -1210,7 +1210,7 @@ export function NavigationSection() {
                   }}>
                     <span style={{ fontSize: 12, color: "rgba(23,23,23,0.45)" }}>Events</span>
                     <ChevronRight size={10} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
-                    <span style={{ display: "inline-flex", alignItems: "center", gap: 4, fontSize: 12, fontWeight: 600, color: "#171717" }}>
+                    <span style={{ display: "inline-flex", alignItems: "center", gap: 4, fontSize: 12, fontWeight: 600, color: "#18181B" }}>
                       <GitHubDark size={13} />
                       Push to main · 3 commits
                     </span>
@@ -1234,7 +1234,7 @@ export function NavigationSection() {
                     <ChevronRight size={10} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
                     <span style={{ fontSize: 12, color: "rgba(23,23,23,0.45)" }}>Files</span>
                     <ChevronRight size={10} strokeWidth={2.5} style={{ color: "#D4D4D8" }} />
-                    <span style={{ display: "inline-flex", alignItems: "center", gap: 4, fontSize: 12, fontWeight: 600, color: "#171717" }}>
+                    <span style={{ display: "inline-flex", alignItems: "center", gap: 4, fontSize: 12, fontWeight: 600, color: "#18181B" }}>
                       <Folder size={13} strokeWidth={1.75} />
                       docs/
                     </span>
@@ -1249,8 +1249,8 @@ export function NavigationSection() {
                       ["Separator", "ChevronRight · 11px · #D4D4D8"],
                       ["Gap", "6px between all elements"],
                       ["Inactive", "rgba(23,23,23,0.45)"],
-                      ["Active", "#171717 · font-weight: 600"],
-                      ["Hover", "Inactive → #171717 on hover"],
+                      ["Active", "#18181B · font-weight: 600"],
+                      ["Hover", "Inactive → #18181B on hover"],
                       ["Vendor logos", "Always paired with vendor name"],
                       ["Mobile", "Hidden (use back button instead)"],
                     ].map(([k, v]) => (
@@ -1320,7 +1320,7 @@ export function NavigationSection() {
                                   <BrandLogo variant="dark" size="sm" className="h-4 w-auto" />
                                   <button
                                     onClick={() => setMobileMenuOpen(false)}
-                                    className="text-[#171717]/55 hover:text-[#171717] transition-colors"
+                                    className="text-[#18181B]/55 hover:text-[#18181B] transition-colors"
                                   >
                                     <IconX size={12} stroke={2} />
                                   </button>
@@ -1334,12 +1334,12 @@ export function NavigationSection() {
                                         key={item.label}
                                         className={`relative flex items-center gap-1.5 px-2 py-1.5 rounded-md text-[9px] font-medium border ${
                                           isActive
-                                            ? "border-[#D4D4D8] bg-white text-[#171717]"
-                                            : "border-transparent text-[#171717]/50"
+                                            ? "border-[#D4D4D8] bg-white text-[#18181B]"
+                                            : "border-transparent text-[#18181B]/50"
                                         }`}
                                       >
                                         {isActive && (
-                                          <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#171717] rounded-r-full" />
+                                          <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#18181B] rounded-r-full" />
                                         )}
                                         <IconComponent size={12} stroke={ICON_STROKE} />
                                         <span>{item.label}</span>
@@ -1354,8 +1354,8 @@ export function NavigationSection() {
 
                         {/* Content placeholder */}
                         <div className="h-48 flex items-center justify-center">
-                          <p className="text-[9px] text-[#171717]/45 text-center px-4">
-                            Tap flag icon to open mobile sidebar
+                          <p className="text-[9px] text-[#18181B]/45 text-center px-4">
+                            Tap BFD wordmark to open mobile sidebar
                           </p>
                         </div>
                       </div>
@@ -1452,19 +1452,19 @@ export function NavigationSection() {
                             key={item.label}
                             className={`relative w-8 h-8 rounded-md flex items-center justify-center mb-0.5 border ${
                               i === 0
-                                ? "border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
-                                : "border-transparent text-[#171717]/50 hover:bg-white/60"
+                                ? "border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
+                                : "border-transparent text-[#18181B]/50 hover:bg-white/60"
                             }`}
                           >
                             {i === 0 && (
-                              <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#171717] rounded-r-full" />
+                              <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#18181B] rounded-r-full" />
                             )}
                             <IconComponent size={14} stroke={ICON_STROKE} />
                           </div>
                         );
                       })}
                       <div className="mt-auto">
-                        <div className="w-6 h-6 rounded-full bg-[#171717]/10 flex items-center justify-center text-[8px] font-bold text-[#171717]">
+                        <div className="w-6 h-6 rounded-full bg-[#18181B]/10 flex items-center justify-center text-[8px] font-bold text-[#18181B]">
                           KP
                         </div>
                       </div>
@@ -1489,8 +1489,8 @@ export function NavigationSection() {
                               key={tab}
                               className={`px-2 py-0.5 text-[10px] font-medium rounded whitespace-nowrap border ${
                                 i === 2
-                                  ? "border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
-                                  : "border-transparent text-[#171717]/50"
+                                  ? "border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
+                                  : "border-transparent text-[#18181B]/50"
                               }`}
                             >
                               {tab}
@@ -1562,12 +1562,12 @@ export function NavigationSection() {
                             key={item.label}
                             className={`relative w-8 h-8 rounded-md flex items-center justify-center mb-0.5 border ${
                               i === 0
-                                ? "border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
-                                : "border-transparent text-[#171717]/50"
+                                ? "border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
+                                : "border-transparent text-[#18181B]/50"
                             }`}
                           >
                             {i === 0 && (
-                              <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#171717] rounded-r-full" />
+                              <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#18181B] rounded-r-full" />
                             )}
                             <IconComponent size={14} stroke={ICON_STROKE} />
                           </div>
@@ -1623,10 +1623,10 @@ export function NavigationSection() {
                       <div className="h-8 w-8 flex items-center justify-center mb-3">
                         <BrandLogo variant="dark" size="sm" className="h-8 w-auto" />
                       </div>
-                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-transparent text-[#171717]/50">
+                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-transparent text-[#18181B]/50">
                         <IconBuilding size={14} stroke={ICON_STROKE} />
                       </div>
-                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-transparent text-[#171717]/50">
+                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-transparent text-[#18181B]/50">
                         <IconBolt size={14} stroke={ICON_STROKE} />
                       </div>
                     </div>
@@ -1641,8 +1641,8 @@ export function NavigationSection() {
                             key={tab}
                             className={`px-2 py-0.5 text-[10px] font-medium rounded border ${
                               i === 1
-                                ? "border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
-                                : "border-transparent text-[#171717]/50"
+                                ? "border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
+                                : "border-transparent text-[#18181B]/50"
                             }`}
                           >
                             {tab}
@@ -1650,21 +1650,21 @@ export function NavigationSection() {
                         ))}
                       </div>
                       <div className="flex items-center justify-center gap-0.5 px-1 py-1 bg-[#F4F4F5] border-b border-[#D4D4D8]">
-                        <ChevronLeft size={10} className="text-[#171717]/40" />
+                        <ChevronLeft size={10} className="text-[#18181B]/40" />
                         {["GitHub", "Clerk", "AWS"].map((v, i) => (
                           <span
                             key={v}
                             className={`px-1.5 py-0.5 text-[9px] font-medium rounded border inline-flex items-center gap-1 ${
                               i === 0
-                                ? "border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
-                                : "border-transparent text-[#171717]/40"
+                                ? "border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_2px_rgba(0,0,0,0.05)]"
+                                : "border-transparent text-[#18181B]/40"
                             }`}
                           >
                             {v === "GitHub" && <GitHubDark size={8} />}
                             {v}
                           </span>
                         ))}
-                        <ChevronRight size={10} className="text-[#171717]/40" />
+                        <ChevronRight size={10} className="text-[#18181B]/40" />
                       </div>
                       <div className="flex-1 bg-bf-paper p-3">
                         <div className="space-y-2">
@@ -1696,11 +1696,11 @@ export function NavigationSection() {
                       <div className="h-8 w-8 flex items-center justify-center mb-3">
                         <BrandLogo variant="dark" size="sm" className="h-8 w-auto" />
                       </div>
-                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-transparent text-[#171717]/50">
+                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-transparent text-[#18181B]/50">
                         <IconBuilding size={14} stroke={ICON_STROKE} />
                       </div>
-                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-[#D4D4D8] bg-white text-[#171717] shadow-[0_1px_2px_rgba(0,0,0,0.05)]">
-                        <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#171717] rounded-r-full" />
+                      <div className="relative w-8 h-8 rounded-md flex items-center justify-center border border-[#D4D4D8] bg-white text-[#18181B] shadow-[0_1px_2px_rgba(0,0,0,0.05)]">
+                        <span className="absolute left-0 top-1/2 -translate-y-1/2 w-[2px] h-3 bg-[#18181B] rounded-r-full" />
                         <IconServer size={14} stroke={ICON_STROKE} />
                       </div>
                     </div>
@@ -1713,8 +1713,8 @@ export function NavigationSection() {
                               key={r}
                               className={`px-1.5 py-0.5 text-[8px] font-medium rounded border ${
                                 i === 1
-                                  ? "border-[#D4D4D8] bg-white text-[#171717]"
-                                  : "border-transparent text-[#171717]/40"
+                                  ? "border-[#D4D4D8] bg-white text-[#18181B]"
+                                  : "border-transparent text-[#18181B]/40"
                               }`}
                             >
                               {r}

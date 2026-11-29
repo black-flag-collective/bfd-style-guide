@@ -68,14 +68,14 @@ function MiniSidebar({ activeIdx = 0 }: { activeIdx?: number }) {
   return (
     <div style={{ width: 48, flexShrink: 0, display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 8, backgroundImage: "linear-gradient(to bottom, #ececec, #dfdfdf)", borderRight: "1px solid #bdbdbd" }}>
       <div style={{ height: 28, width: 28, marginBottom: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <img src="/logos/mark-dark.svg" alt="" style={{ height: 22, width: "auto" }} />
+        <img src="/logos/bfd-dark.svg" alt="" style={{ width: 40, height: "auto" }} />
       </div>
       {items.map((item, i) => {
         const Ic = item.Icon;
         const active = i === activeIdx;
         return (
-          <div key={item.label} style={{ position: "relative", width: 32, height: 32, borderRadius: 6, display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 2, border: active ? "1px solid #D4D4D8" : "1px solid transparent", background: active ? "#fff" : "transparent", color: active ? "#171717" : "rgba(23,23,23,0.45)", boxShadow: active ? "0 1px 2px rgba(0,0,0,0.05)" : "none" }}>
-            {active && <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 2, height: 10, borderRadius: "0 99px 99px 0", background: "#171717" }} />}
+          <div key={item.label} style={{ position: "relative", width: 32, height: 32, borderRadius: 6, display: "flex", alignItems: "center", justifyContent: "center", marginBottom: 2, border: active ? "1px solid #D4D4D8" : "1px solid transparent", background: active ? "#fff" : "transparent", color: active ? "#18181B" : "rgba(23,23,23,0.45)", boxShadow: active ? "0 1px 2px rgba(0,0,0,0.05)" : "none" }}>
+            {active && <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 2, height: 10, borderRadius: "0 99px 99px 0", background: "#18181B" }} />}
             <Ic size={14} stroke={1.75} />
           </div>
         );
@@ -142,7 +142,7 @@ export function ComplexComponentsSection() {
                               flexShrink: 0,
                               border: activeVendor === i ? "1px solid #D4D4D8" : "1px solid transparent",
                               background: activeVendor === i ? "#fff" : "transparent",
-                              color: activeVendor === i ? "#171717" : "rgba(23,23,23,0.45)",
+                              color: activeVendor === i ? "#18181B" : "rgba(23,23,23,0.45)",
                               boxShadow: activeVendor === i ? "0 1px 2px rgba(0,0,0,0.05)" : "none",
                               cursor: "pointer",
                               transition: "all 150ms ease",
@@ -173,7 +173,7 @@ export function ComplexComponentsSection() {
                               {vendorIcon(vendors[activeVendor].id, 18)}
                             </span>
                             <div>
-                              <p style={{ fontSize: 13, fontWeight: 600, color: "#171717" }}>{vendors[activeVendor].name}</p>
+                              <p style={{ fontSize: 13, fontWeight: 600, color: "#18181B" }}>{vendors[activeVendor].name}</p>
                               <p style={{ fontSize: 10, color: "#71717A" }}>Connected · 3 jobs active</p>
                             </div>
                           </div>
@@ -188,13 +188,13 @@ export function ComplexComponentsSection() {
                                   padding: "7px 0",
                                   fontSize: 10,
                                   fontWeight: 500,
-                                  borderBottom: activeFace === i ? "2px solid #171717" : "2px solid transparent",
-                                  color: activeFace === i ? "#171717" : "#71717A",
+                                  borderBottom: activeFace === i ? "2px solid #18181B" : "2px solid transparent",
+                                  color: activeFace === i ? "#18181B" : "#71717A",
                                   background: "transparent",
                                   border: "none",
                                   borderBottomWidth: 2,
                                   borderBottomStyle: "solid",
-                                  borderBottomColor: activeFace === i ? "#171717" : "transparent",
+                                  borderBottomColor: activeFace === i ? "#18181B" : "transparent",
                                   cursor: "pointer",
                                   transition: "all 150ms ease",
                                   position: "relative",
@@ -244,8 +244,8 @@ export function ComplexComponentsSection() {
                     <div style={{ marginBottom: 14 }}>
                       <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 8 }}>
                         <CursorIcon size={14} />
-                        <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#171717" }}>Code Generation</span>
-                        <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$142.30</span>
+                        <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#18181B" }}>Code Generation</span>
+                        <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$142.30</span>
                       </div>
                       <div style={{ border: "1px solid #D4D4D8", borderRadius: 8, background: "#fff", overflow: "hidden" }}>
                         {/* Cursor header — expanded */}
@@ -256,10 +256,10 @@ export function ComplexComponentsSection() {
                           <ChevronRight size={12} strokeWidth={2} style={{ color: "#71717A", transform: expandedAccordion === 99 ? "rotate(90deg)" : "none", transition: "transform 200ms", flexShrink: 0 }} />
                           <CursorIcon size={18} />
                           <div style={{ flex: 1, textAlign: "left", minWidth: 0 }}>
-                            <p style={{ fontSize: 12, fontWeight: 600, color: "#171717" }}>Cursor</p>
+                            <p style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>Cursor</p>
                             <p style={{ fontSize: 9, color: "#71717A" }}>47 sessions · 3 contributors · 2.6M tokens</p>
                           </div>
-                          <span style={{ fontSize: 14, fontWeight: 700, fontFamily: "monospace", color: "#171717", flexShrink: 0 }}>$142.30</span>
+                          <span style={{ fontSize: 14, fontWeight: 700, fontFamily: "monospace", color: "#18181B", flexShrink: 0 }}>$142.30</span>
                         </button>
                         <AnimatePresence initial={false}>
                           {expandedAccordion === 99 && (
@@ -274,20 +274,20 @@ export function ComplexComponentsSection() {
                               <div style={{ borderBottom: "1px solid #F4F4F5" }}>
                                 <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                   <ChevronDown size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                    <img src="/logos/mark-light.svg" alt="" style={{ height: 10, width: "auto" }} />
+                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                    <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
                                   </div>
-                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#171717" }}>BFD Admin Apps</span>
+                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Admin Apps</span>
                                   <span style={{ fontSize: 9, color: "#71717A" }}>28 sessions</span>
-                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$86.42</span>
+                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$86.42</span>
                                 </div>
                                 {/* Contributor: Keith Pattison */}
                                 <div style={{ padding: "4px 14px 6px 56px" }}>
                                   <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "4px 0", borderBottom: "1px solid #F4F4F5" }}>
                                     <div style={{ width: 18, height: 18, borderRadius: "50%", background: "linear-gradient(135deg, #14B8A6, #0891B2)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 7, fontWeight: 700, color: "#fff", flexShrink: 0 }}>KP</div>
-                                    <span style={{ fontSize: 10, fontWeight: 500, color: "#171717" }}>Keith Pattison</span>
+                                    <span style={{ fontSize: 10, fontWeight: 500, color: "#18181B" }}>Keith Pattison</span>
                                     <span style={{ fontSize: 9, color: "#71717A" }}>1.2M tokens</span>
-                                    <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$62.30</span>
+                                    <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$62.30</span>
                                   </div>
                                   {/* Event rows */}
                                   <div style={{ paddingLeft: 24, paddingTop: 2 }}>
@@ -298,7 +298,7 @@ export function ComplexComponentsSection() {
                                     ].map((ev, i) => (
                                       <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 9, color: "#71717A", padding: "2px 0" }}>
                                         <span style={{ width: 40, flexShrink: 0 }}>{ev.date}</span>
-                                        <span style={{ fontFamily: "monospace", fontWeight: 600, color: "#171717", width: 36 }}>{ev.cost}</span>
+                                        <span style={{ fontFamily: "monospace", fontWeight: 600, color: "#18181B", width: 36 }}>{ev.cost}</span>
                                         <span style={{ fontFamily: "monospace" }}>{ev.tokens}</span>
                                         <span style={{ padding: "0 4px", fontSize: 8, fontWeight: 600, borderRadius: 2, background: ev.model.includes("opus") ? "#F0EEFF" : "#E8F4F8", color: ev.model.includes("opus") ? "#5E6AD2" : "#0891B2" }}>{ev.model}</span>
                                       </div>
@@ -309,7 +309,7 @@ export function ComplexComponentsSection() {
                                     <div style={{ width: 18, height: 18, borderRadius: "50%", background: "#E4E4E7", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 7, fontWeight: 700, color: "#71717A", flexShrink: 0 }}>AG</div>
                                     <span style={{ fontSize: 10, fontWeight: 500, color: "#71717A" }}>Background Agent</span>
                                     <span style={{ fontSize: 9, color: "#A1A1AA" }}>400K tokens</span>
-                                    <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$24.12</span>
+                                    <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$24.12</span>
                                   </div>
                                 </div>
                               </div>
@@ -317,24 +317,24 @@ export function ComplexComponentsSection() {
                               <div style={{ borderBottom: "1px solid #F4F4F5" }}>
                                 <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                   <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                    <img src="/logos/mark-light.svg" alt="" style={{ height: 10, width: "auto" }} />
+                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                    <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
                                   </div>
-                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#171717" }}>MeetingOS</span>
+                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>MeetingOS</span>
                                   <span style={{ fontSize: 9, color: "#71717A" }}>12 sessions</span>
-                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$32.10</span>
+                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$32.10</span>
                                 </div>
                               </div>
                               {/* Project: BFD Platform (collapsed) */}
                               <div>
                                 <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                   <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                    <img src="/logos/mark-light.svg" alt="" style={{ height: 10, width: "auto" }} />
+                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                    <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
                                   </div>
-                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#171717" }}>BFD Platform</span>
+                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Platform</span>
                                   <span style={{ fontSize: 9, color: "#71717A" }}>7 sessions</span>
-                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$23.78</span>
+                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$23.78</span>
                                 </div>
                               </div>
                             </motion.div>
@@ -347,8 +347,8 @@ export function ComplexComponentsSection() {
                     <div>
                       <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 8 }}>
                         <IconServer size={14} stroke={1.75} style={{ color: "#71717A" }} />
-                        <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#171717" }}>Infrastructure</span>
-                        <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$1,620.00</span>
+                        <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#18181B" }}>Infrastructure</span>
+                        <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$1,620.00</span>
                       </div>
                       <div style={{ display: "flex", flexDirection: "column", gap: 6 }}>
                         {([
@@ -369,10 +369,10 @@ export function ComplexComponentsSection() {
                                   {vendorIcon(provider.vendorId, 16)}
                                 </span>
                                 <div style={{ flex: 1, textAlign: "left", minWidth: 0 }}>
-                                  <p style={{ fontSize: 12, fontWeight: 600, color: "#171717" }}>{provider.name}</p>
+                                  <p style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>{provider.name}</p>
                                   <p style={{ fontSize: 9, color: "#71717A" }}>{provider.subtitle}</p>
                                 </div>
-                                <span style={{ fontSize: 13, fontWeight: 600, fontFamily: "monospace", color: "#171717", flexShrink: 0 }}>{provider.total}</span>
+                                <span style={{ fontSize: 13, fontWeight: 600, fontFamily: "monospace", color: "#18181B", flexShrink: 0 }}>{provider.total}</span>
                               </button>
                               <AnimatePresence initial={false}>
                                 {isOpen && (
@@ -386,7 +386,7 @@ export function ComplexComponentsSection() {
                                     <div style={{ borderTop: "1px solid #E4E4E7", padding: "0 14px" }}>
                                       {provider.items.map((item, i) => (
                                         <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "8px 0", borderBottom: i < provider.items.length - 1 ? "1px solid #F4F4F5" : "none" }}>
-                                          <span style={{ fontSize: 11, color: "#171717" }}>{item.name}</span>
+                                          <span style={{ fontSize: 11, color: "#18181B" }}>{item.name}</span>
                                           <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
                                             {"pct" in item && <span style={{ fontSize: 9, color: "#A1A1AA" }}>{(item as { pct: string }).pct}</span>}
                                             <span style={{ fontSize: 11, fontFamily: "monospace", color: "#71717A" }}>{item.cost}</span>
@@ -431,19 +431,19 @@ export function ComplexComponentsSection() {
                 return (
                   <div style={{ height: "100%", overflowY: "auto", background: "#FAFAFA", padding: p }}>
                     <div style={{ maxWidth: 680, margin: "0 auto" }}>
-                      <h1 style={{ fontSize: isMobile ? 18 : 22, fontWeight: 700, color: "#171717", marginBottom: 8, letterSpacing: "-0.01em" }}>Project Architecture</h1>
+                      <h1 style={{ fontSize: isMobile ? 18 : 22, fontWeight: 700, color: "#18181B", marginBottom: 8, letterSpacing: "-0.01em" }}>Project Architecture</h1>
                       <p style={{ fontSize: 13, color: "#71717A", lineHeight: 1.6, marginBottom: 14 }}>
                         This document describes the monorepo structure and key conventions used across
-                        all Black Flag Design projects.
+                        all BFD projects.
                       </p>
-                      <h2 style={{ fontSize: isMobile ? 15 : 17, fontWeight: 600, color: "#171717", marginBottom: 6, marginTop: 18 }}>Tech Stack</h2>
-                      <ul style={{ fontSize: 12, color: "#171717", lineHeight: 1.8, paddingLeft: 18, marginBottom: 14 }}>
+                      <h2 style={{ fontSize: isMobile ? 15 : 17, fontWeight: 600, color: "#18181B", marginBottom: 6, marginTop: 18 }}>Tech Stack</h2>
+                      <ul style={{ fontSize: 12, color: "#18181B", lineHeight: 1.8, paddingLeft: 18, marginBottom: 14 }}>
                         <li><strong>Frontend:</strong> React 19, TanStack Router, Tailwind CSS v4</li>
                         <li><strong>Backend:</strong> Convex (real-time, serverless)</li>
                         <li><strong>Auth:</strong> Clerk (SSO, RBAC)</li>
                         <li><strong>Infra:</strong> Fly.io, Cloudflare, Neon PostgreSQL</li>
                       </ul>
-                      <h2 style={{ fontSize: isMobile ? 15 : 17, fontWeight: 600, color: "#171717", marginBottom: 6, marginTop: 18 }}>Folder Structure</h2>
+                      <h2 style={{ fontSize: isMobile ? 15 : 17, fontWeight: 600, color: "#18181B", marginBottom: 6, marginTop: 18 }}>Folder Structure</h2>
                       <div style={{ background: "#1e1e2e", borderRadius: 8, padding: "14px 16px", fontFamily: "'JetBrains Mono', monospace", fontSize: 11, color: "#cdd6f4", lineHeight: 1.7, overflowX: "auto", marginBottom: 14 }}>
                         <span style={{ color: "#89b4fa" }}>bfd-admin-apps/</span>{"\n"}
                         {"  "}├── <span style={{ color: "#a6e3a1" }}>projects/</span>{"\n"}
@@ -455,7 +455,7 @@ export function ComplexComponentsSection() {
                         {"  "}└── <span style={{ color: "#a6e3a1" }}>shared/</span>              <span style={{ color: "#6c7086" }}># Cross-project types</span>
                       </div>
                       <p style={{ fontSize: 12, color: "#71717A", lineHeight: 1.6 }}>
-                        Each project has its own <code style={{ fontSize: 11, background: "#E4E4E7", padding: "1px 5px", borderRadius: 3, fontFamily: "'JetBrains Mono', monospace", color: "#171717" }}>package.json</code> and
+                        Each project has its own <code style={{ fontSize: 11, background: "#E4E4E7", padding: "1px 5px", borderRadius: 3, fontFamily: "'JetBrains Mono', monospace", color: "#18181B" }}>package.json</code> and
                         independent deployment pipeline via GitHub Actions.
                       </p>
                     </div>
@@ -491,7 +491,7 @@ export function ComplexComponentsSection() {
                       {/* Header */}
                       <div style={{ height: 40, display: "flex", alignItems: "center", padding: "0 14px", background: "#FAFAFA", borderBottom: "2px solid #D4D4D8" }}>
                         <Settings size={13} strokeWidth={1.75} style={{ color: "#71717A", marginRight: 6 }} />
-                        <span style={{ fontSize: 14, fontWeight: 600, color: "#171717" }}>Settings</span>
+                        <span style={{ fontSize: 14, fontWeight: 600, color: "#18181B" }}>Settings</span>
                       </div>
                       {/* Tab bar */}
                       <div style={{ display: "flex", gap: 3, padding: "4px 6px", backgroundImage: "linear-gradient(to bottom, #f2f2f2, #dcdcdc)", borderBottom: "1px solid #c8c8c8" }}>
@@ -506,7 +506,7 @@ export function ComplexComponentsSection() {
                               borderRadius: 5,
                               border: activeSettingsTab === i ? "1px solid #D4D4D8" : "1px solid transparent",
                               background: activeSettingsTab === i ? "#fff" : "transparent",
-                              color: activeSettingsTab === i ? "#171717" : "rgba(23,23,23,0.45)",
+                              color: activeSettingsTab === i ? "#18181B" : "rgba(23,23,23,0.45)",
                               boxShadow: activeSettingsTab === i ? "0 1px 2px rgba(0,0,0,0.05)" : "none",
                               cursor: "pointer",
                               transition: "all 150ms ease",
@@ -533,7 +533,7 @@ export function ComplexComponentsSection() {
                               borderRadius: 4,
                               border: activeSubNav === i ? "1px solid #D4D4D8" : "1px solid transparent",
                               background: activeSubNav === i ? "#fff" : "transparent",
-                              color: activeSubNav === i ? "#171717" : "rgba(23,23,23,0.4)",
+                              color: activeSubNav === i ? "#18181B" : "rgba(23,23,23,0.4)",
                               boxShadow: activeSubNav === i ? "0 1px 2px rgba(0,0,0,0.05)" : "none",
                               cursor: "pointer",
                               transition: "all 150ms ease",
@@ -549,34 +549,34 @@ export function ComplexComponentsSection() {
                       <div style={{ flex: 1, background: "#FAFAFA", padding: isMobile ? 12 : 16, overflowY: "auto" }}>
                         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                           <div>
-                            <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#171717", marginBottom: 3 }}>API Key</label>
+                            <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>API Key</label>
                             <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center" }}>
                               <span style={{ fontSize: 12, fontFamily: "monospace", color: "#71717A" }}>ghp_xxxx...xxxx</span>
                             </div>
                           </div>
                           <div>
-                            <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#171717", marginBottom: 3 }}>Webhook URL</label>
+                            <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Webhook URL</label>
                             <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center" }}>
                               <span style={{ fontSize: 12, fontFamily: "monospace", color: "#71717A" }}>https://api.blackflag.dev/hooks/gh</span>
                             </div>
                           </div>
                           <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 8 }}>
                             <div>
-                              <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#171717", marginBottom: 3 }}>Organization</label>
+                              <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Organization</label>
                               <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                                <span style={{ fontSize: 12, color: "#171717" }}>black-flag</span>
+                                <span style={{ fontSize: 12, color: "#18181B" }}>black-flag</span>
                                 <ChevronDown size={11} style={{ color: "#71717A" }} />
                               </div>
                             </div>
                             <div>
-                              <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#171717", marginBottom: 3 }}>Sync Interval</label>
+                              <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Sync Interval</label>
                               <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center" }}>
-                                <span style={{ fontSize: 12, color: "#171717" }}>5 minutes</span>
+                                <span style={{ fontSize: 12, color: "#18181B" }}>5 minutes</span>
                               </div>
                             </div>
                           </div>
                           <div style={{ display: "flex", gap: 6, marginTop: 8, justifyContent: "flex-end" }}>
-                            <button style={{ padding: "5px 12px", fontSize: 11, fontWeight: 500, borderRadius: 5, border: "none", background: "#171717", color: "#fff", cursor: "pointer" }}>Save</button>
+                            <button style={{ padding: "5px 12px", fontSize: 11, fontWeight: 500, borderRadius: 5, border: "none", background: "#18181B", color: "#fff", cursor: "pointer" }}>Save</button>
                             <button style={{ padding: "5px 12px", fontSize: 11, fontWeight: 500, borderRadius: 5, border: "1px solid #D4D4D8", background: "transparent", color: "#71717A", cursor: "pointer" }}>Cancel</button>
                           </div>
                         </div>

@@ -85,7 +85,7 @@ function MiniSidebar({ activeIdx = 0 }: { activeIdx?: number }) {
       }}
     >
       <div style={{ height: 28, width: 28, marginBottom: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
-        <img src="/logos/mark-dark.svg" alt="" style={{ height: 22, width: "auto" }} />
+        <img src="/logos/bfd-dark.svg" alt="" style={{ width: 40, height: "auto" }} />
       </div>
       {sidebarItems.map((item, i) => {
         const Ic = item.Icon;
@@ -104,12 +104,12 @@ function MiniSidebar({ activeIdx = 0 }: { activeIdx?: number }) {
               marginBottom: 2,
               border: active ? "1px solid #D4D4D8" : "1px solid transparent",
               background: active ? "#fff" : "transparent",
-              color: active ? "#171717" : "rgba(23,23,23,0.45)",
+              color: active ? "#18181B" : "rgba(23,23,23,0.45)",
               boxShadow: active ? "0 1px 2px rgba(0,0,0,0.05)" : "none",
             }}
           >
             {active && (
-              <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 2, height: 10, borderRadius: "0 99px 99px 0", background: "#171717" }} />
+              <span style={{ position: "absolute", left: 0, top: "50%", transform: "translateY(-50%)", width: 2, height: 10, borderRadius: "0 99px 99px 0", background: "#18181B" }} />
             )}
             <Ic size={14} stroke={1.75} />
           </div>
@@ -246,8 +246,8 @@ export function PageLayoutsSection() {
                     {!isMobile && <MiniSidebar activeIdx={0} />}
                     <div style={{ flex: 1, display: "flex", flexDirection: "column", minWidth: 0 }}>
                       <div style={{ height: 44, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 14px", background: "#FAFAFA", borderBottom: "2px solid #D4D4D8" }}>
-                        <span style={{ fontSize: 14, fontWeight: 600, color: "#171717" }}>Clients</span>
-                        <span style={{ padding: "3px 10px", fontSize: 10, fontWeight: 700, borderRadius: 5, background: "#171717", color: "#fff", cursor: "pointer" }}>+ New</span>
+                        <span style={{ fontSize: 14, fontWeight: 600, color: "#18181B" }}>Clients</span>
+                        <span style={{ padding: "3px 10px", fontSize: 10, fontWeight: 700, borderRadius: 5, background: "#18181B", color: "#fff", cursor: "pointer" }}>+ New</span>
                       </div>
                       <div style={{ flex: 1, background: "#FAFAFA", padding: isMobile ? 10 : 14, overflowY: "auto" }}>
                         <div style={{ display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 10 }}>
@@ -263,7 +263,7 @@ export function PageLayoutsSection() {
                                       {getInitials(c.name)}
                                     </div>
                                   )}
-                                  <span style={{ fontSize: 12, fontWeight: 600, color: "#171717" }}>{c.name}</span>
+                                  <span style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>{c.name}</span>
                                 </div>
                                 <p style={{ fontSize: 10, color: "#71717A", lineHeight: 1.4 }}>{c.description}</p>
                                 {c.websiteUrl && (
@@ -283,7 +283,7 @@ export function PageLayoutsSection() {
             </DeviceFrame>
           </motion.div>
 
-          {/* ── 2. Client Detail — Black Flag ── */}
+          {/* ── 2. Client Detail — BFD ── */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -293,7 +293,7 @@ export function PageLayoutsSection() {
           >
             <h3 className="text-sm font-medium text-bf-text mb-2 uppercase tracking-wider">2 · Client Detail</h3>
             <p className="text-sm text-bf-muted mb-5 max-w-xl">
-              Drill-down view for Black Flag. Chrome header with logo, 6 tabs
+              Drill-down view for BFD. Chrome header with logo, 6 tabs
               (Meetings, Files, Projects, Events, Expenses, Settings). Projects
               tab shows activity indicators and vendor integration badges.
             </p>
@@ -310,16 +310,16 @@ export function PageLayoutsSection() {
                           <nav style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 10, color: "#71717A", marginBottom: 4 }}>
                             <span>Clients</span>
                             <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
-                            <span style={{ color: "#171717", fontWeight: 500 }}>Black Flag</span>
+                            <span style={{ color: "#18181B", fontWeight: 500 }}>BFD</span>
                           </nav>
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                           <img
-                            src="https://www.google.com/s2/favicons?domain=blackflag.design&sz=128"
+                            src="/logos/bfd-dark.svg"
                             alt=""
                             style={{ width: 28, height: 28, borderRadius: 6, objectFit: "contain" }}
                           />
-                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#171717", letterSpacing: "-0.01em" }}>Black Flag</span>
+                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#18181B", letterSpacing: "-0.01em" }}>BFD</span>
                           <span style={{ fontSize: 10, color: "#71717A", fontFamily: "monospace" }}>blackflag.design</span>
                         </div>
                       </div>
@@ -338,7 +338,7 @@ export function PageLayoutsSection() {
                               flexShrink: 0,
                               border: activeClientTab === i ? "1px solid #D4D4D8" : "1px solid transparent",
                               background: activeClientTab === i ? "#fff" : "transparent",
-                              color: activeClientTab === i ? "#171717" : "rgba(23,23,23,0.45)",
+                              color: activeClientTab === i ? "#18181B" : "rgba(23,23,23,0.45)",
                               boxShadow: activeClientTab === i ? "0 1px 2px rgba(0,0,0,0.05)" : "none",
                               cursor: "pointer",
                               transition: "all 150ms ease",
@@ -346,7 +346,7 @@ export function PageLayoutsSection() {
                           >
                             {tab}
                             {tab === "Projects" && (
-                              <span style={{ marginLeft: 4, fontSize: 9, fontWeight: 700, padding: "0 4px", borderRadius: 3, background: "#171717", color: "#fff" }}>
+                              <span style={{ marginLeft: 4, fontSize: 9, fontWeight: 700, padding: "0 4px", borderRadius: 3, background: "#18181B", color: "#fff" }}>
                                 {blackFlagProjects.length}
                               </span>
                             )}
@@ -364,10 +364,10 @@ export function PageLayoutsSection() {
                                 {p.costThisWeek.replace("$", "")}
                               </span>
                               <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 6 }}>
-                                <div style={{ width: 24, height: 24, borderRadius: 5, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/mark-light.svg" alt="" style={{ height: 15, width: "auto" }} />
+                                <div style={{ width: 24, height: 24, borderRadius: 5, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 30, height: "auto" }} />
                                 </div>
-                                <span style={{ fontSize: 12, fontWeight: 600, color: "#171717" }}>{p.name}</span>
+                                <span style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>{p.name}</span>
                               </div>
                               {/* Activity row */}
                               <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 9, color: "#71717A" }}>
@@ -423,18 +423,18 @@ export function PageLayoutsSection() {
                             <span>Clients</span>
                             <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
                             <span style={{ display: "inline-flex", alignItems: "center", gap: 3 }}>
-                              <img src="https://www.google.com/s2/favicons?domain=blackflag.design&sz=128" alt="" style={{ width: 11, height: 11, borderRadius: 2 }} />
-                              Black Flag
+                              <img src="/logos/bfd-dark.svg" alt="" style={{ width: 11, height: 11, borderRadius: 2 }} />
+                              BFD
                             </span>
                             <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
-                            <span style={{ color: "#171717", fontWeight: 500 }}>BFD Admin Apps</span>
+                            <span style={{ color: "#18181B", fontWeight: 500 }}>BFD Admin Apps</span>
                           </nav>
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                          <div style={{ width: 28, height: 28, borderRadius: 6, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                            <img src="/logos/mark-light.svg" alt="" style={{ height: 18, width: "auto" }} />
+                          <div style={{ width: 28, height: 28, borderRadius: 6, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                            <img src="/logos/bfd-light.svg" alt="" style={{ width: 36, height: "auto" }} />
                           </div>
-                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#171717", letterSpacing: "-0.01em" }}>BFD Admin Apps</span>
+                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#18181B", letterSpacing: "-0.01em" }}>BFD Admin Apps</span>
                         </div>
                       </div>
                       {/* Tab strip — 9 tabs with icons */}
@@ -457,7 +457,7 @@ export function PageLayoutsSection() {
                                 flexShrink: 0,
                                 border: activeProjectTab === i ? "1px solid #D4D4D8" : "1px solid transparent",
                                 background: activeProjectTab === i ? "#fff" : "transparent",
-                                color: activeProjectTab === i ? "#171717" : "rgba(23,23,23,0.45)",
+                                color: activeProjectTab === i ? "#18181B" : "rgba(23,23,23,0.45)",
                                 boxShadow: activeProjectTab === i ? "0 1px 2px rgba(0,0,0,0.05)" : "none",
                                 cursor: "pointer",
                                 transition: "all 150ms ease",
@@ -496,8 +496,8 @@ export function PageLayoutsSection() {
                                     fontSize: 9,
                                     fontWeight: 500,
                                     borderRadius: 4,
-                                    border: f.active ? "1px solid #171717" : "1px solid #D4D4D8",
-                                    background: f.active ? "#171717" : "transparent",
+                                    border: f.active ? "1px solid #18181B" : "1px solid #D4D4D8",
+                                    background: f.active ? "#18181B" : "transparent",
                                     color: f.active ? "#fff" : "#71717A",
                                     whiteSpace: "nowrap",
                                     cursor: "pointer",
@@ -514,11 +514,11 @@ export function PageLayoutsSection() {
                         <div style={{ flex: 1, padding: "8px 12px", overflowY: "auto" }}>
                           {eventSamples.map((ev, idx) => (
                             <div key={idx} style={{ display: "flex", alignItems: "center", gap: 8, padding: 8, borderRadius: 6, border: "1px solid #D4D4D8", marginBottom: 5, background: "#fff", cursor: "pointer" }}>
-                              <div style={{ width: 24, height: 24, borderRadius: "50%", background: "#E4E4E7", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 8, fontWeight: 700, color: "#171717", flexShrink: 0 }}>
+                              <div style={{ width: 24, height: 24, borderRadius: "50%", background: "#E4E4E7", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 8, fontWeight: 700, color: "#18181B", flexShrink: 0 }}>
                                 {ev.actor.slice(0, 2).toUpperCase()}
                               </div>
                               <div style={{ flex: 1, minWidth: 0 }}>
-                                <p style={{ fontSize: 10, fontWeight: 500, color: "#171717", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{ev.title}</p>
+                                <p style={{ fontSize: 10, fontWeight: 500, color: "#18181B", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{ev.title}</p>
                                 <div style={{ display: "flex", gap: 4, marginTop: 2, alignItems: "center" }}>
                                   {vendorIcon(ev.vendorId, 10)}
                                   <span style={{ fontSize: 8, color: "#71717A" }}>{ev.actor} · {ev.time}</span>
@@ -567,18 +567,18 @@ export function PageLayoutsSection() {
                               NCEE
                             </span>
                             <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
-                            <span style={{ color: "#171717", fontWeight: 500 }}>Teaching Partner</span>
+                            <span style={{ color: "#18181B", fontWeight: 500 }}>Teaching Partner</span>
                           </nav>
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                           <img src="https://www.google.com/s2/favicons?domain=ncee.org&sz=128" alt="" style={{ width: 24, height: 24, borderRadius: 5 }} />
-                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#171717" }}>Teaching Partner</span>
+                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#18181B" }}>Teaching Partner</span>
                         </div>
                       </div>
                       {/* Tabs */}
                       <div style={{ display: "flex", gap: 3, padding: "4px 6px", backgroundImage: "linear-gradient(to bottom, #f2f2f2, #dcdcdc)", borderBottom: "1px solid #c8c8c8" }}>
                         {["Meetings", "Files", "Events"].map((t, i) => (
-                          <span key={t} style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", fontSize: 10, fontWeight: 500, borderRadius: 4, border: i === 1 ? "1px solid #D4D4D8" : "1px solid transparent", background: i === 1 ? "#fff" : "transparent", color: i === 1 ? "#171717" : "rgba(23,23,23,0.45)" }}>
+                          <span key={t} style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", fontSize: 10, fontWeight: 500, borderRadius: 4, border: i === 1 ? "1px solid #D4D4D8" : "1px solid transparent", background: i === 1 ? "#fff" : "transparent", color: i === 1 ? "#18181B" : "rgba(23,23,23,0.45)" }}>
                             {i === 0 && <Video size={10} strokeWidth={1.5} />}
                             {i === 1 && <FileText size={10} strokeWidth={1.5} />}
                             {i === 2 && <Activity size={10} strokeWidth={1.5} />}
@@ -591,11 +591,11 @@ export function PageLayoutsSection() {
                         <div style={{ display: "flex", alignItems: "center", gap: 3, fontSize: 10, color: "#71717A" }}>
                           <span style={{ cursor: "pointer" }}>Files</span>
                           <ChevronRight size={10} style={{ color: "#D4D4D8" }} />
-                          <span style={{ color: "#171717", fontWeight: 500 }}>docs</span>
+                          <span style={{ color: "#18181B", fontWeight: 500 }}>docs</span>
                         </div>
                         <div style={{ display: "flex", gap: 4 }}>
                           <span style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", fontSize: 9, fontWeight: 500, borderRadius: 4, border: "1px solid #D4D4D8", color: "#71717A", cursor: "pointer" }}><FolderPlus size={10} /> New folder</span>
-                          <span style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", fontSize: 9, fontWeight: 500, borderRadius: 4, background: "#171717", color: "#fff", cursor: "pointer" }}><Upload size={10} /> Upload</span>
+                          <span style={{ display: "inline-flex", alignItems: "center", gap: 3, padding: "3px 8px", fontSize: 9, fontWeight: 500, borderRadius: 4, background: "#18181B", color: "#fff", cursor: "pointer" }}><Upload size={10} /> Upload</span>
                         </div>
                       </div>
                       {/* Grid */}
@@ -609,7 +609,7 @@ export function PageLayoutsSection() {
                                 <File size={16} strokeWidth={1.5} style={{ color: "#71717A", flexShrink: 0 }} />
                               )}
                               <div style={{ flex: 1, minWidth: 0 }}>
-                                <p style={{ fontSize: 11, fontWeight: 500, color: "#171717", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{f.name}</p>
+                                <p style={{ fontSize: 11, fontWeight: 500, color: "#18181B", whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{f.name}</p>
                                 {f.type === "file" && <p style={{ fontSize: 9, color: "#71717A" }}>{f.size}</p>}
                               </div>
                             </div>
@@ -651,20 +651,20 @@ export function PageLayoutsSection() {
                             <span>Clients</span>
                             <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
                             <span style={{ display: "inline-flex", alignItems: "center", gap: 3 }}>
-                              <img src="https://www.google.com/s2/favicons?domain=blackflag.design&sz=128" alt="" style={{ width: 11, height: 11, borderRadius: 2 }} />
-                              Black Flag
+                              <img src="/logos/bfd-dark.svg" alt="" style={{ width: 11, height: 11, borderRadius: 2 }} />
+                              BFD
                             </span>
                           </nav>
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                          <img src="https://www.google.com/s2/favicons?domain=blackflag.design&sz=128" alt="" style={{ width: 24, height: 24, borderRadius: 5 }} />
-                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#171717" }}>Black Flag</span>
+                          <img src="/logos/bfd-dark.svg" alt="" style={{ width: 24, height: 24, borderRadius: 5 }} />
+                          <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#18181B" }}>BFD</span>
                         </div>
                       </div>
                       {/* Tab strip — Expenses active */}
                       <div style={{ display: "flex", gap: 3, padding: "5px 6px", backgroundImage: "linear-gradient(to bottom, #f2f2f2, #dcdcdc)", borderBottom: "1px solid #c8c8c8", overflowX: "auto" }}>
                         {clientDetailTabs.map((tab, i) => (
-                          <span key={tab} style={{ padding: "4px 10px", fontSize: 11, fontWeight: 500, borderRadius: 5, whiteSpace: "nowrap", flexShrink: 0, border: i === 4 ? "1px solid #D4D4D8" : "1px solid transparent", background: i === 4 ? "#fff" : "transparent", color: i === 4 ? "#171717" : "rgba(23,23,23,0.45)", boxShadow: i === 4 ? "0 1px 2px rgba(0,0,0,0.05)" : "none" }}>
+                          <span key={tab} style={{ padding: "4px 10px", fontSize: 11, fontWeight: 500, borderRadius: 5, whiteSpace: "nowrap", flexShrink: 0, border: i === 4 ? "1px solid #D4D4D8" : "1px solid transparent", background: i === 4 ? "#fff" : "transparent", color: i === 4 ? "#18181B" : "rgba(23,23,23,0.45)", boxShadow: i === 4 ? "0 1px 2px rgba(0,0,0,0.05)" : "none" }}>
                             {tab}
                           </span>
                         ))}
@@ -674,11 +674,11 @@ export function PageLayoutsSection() {
                         {/* Total + controls */}
                         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 10 }}>
                           <div>
-                            <span style={{ fontSize: 13, fontWeight: 600, color: "#171717" }}>Estimated Expenses</span>
-                            <span style={{ fontSize: 18, fontWeight: 700, fontFamily: "monospace", color: "#171717", marginLeft: 10 }}>$1,762.30</span>
+                            <span style={{ fontSize: 13, fontWeight: 600, color: "#18181B" }}>Estimated Expenses</span>
+                            <span style={{ fontSize: 18, fontWeight: 700, fontFamily: "monospace", color: "#18181B", marginLeft: 10 }}>$1,762.30</span>
                           </div>
                           <div style={{ display: "flex", gap: 4 }}>
-                            <span style={{ padding: "3px 8px", fontSize: 9, fontWeight: 500, borderRadius: 4, border: "1px solid #171717", background: "#171717", color: "#fff" }}>Month to date</span>
+                            <span style={{ padding: "3px 8px", fontSize: 9, fontWeight: 500, borderRadius: 4, border: "1px solid #18181B", background: "#18181B", color: "#fff" }}>Month to date</span>
                             <span style={{ padding: "3px 8px", fontSize: 9, fontWeight: 500, borderRadius: 4, border: "1px solid #D4D4D8", color: "#71717A" }}>Last month</span>
                             <span style={{ padding: "3px 8px", fontSize: 9, fontWeight: 500, borderRadius: 4, border: "1px solid #D4D4D8", color: "#71717A", cursor: "pointer" }}>Download PDF</span>
                           </div>
@@ -688,37 +688,37 @@ export function PageLayoutsSection() {
                         <div style={{ marginBottom: 14 }}>
                           <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 8 }}>
                             <CursorIcon size={14} />
-                            <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#171717" }}>Code Generation</span>
-                            <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$142.30</span>
+                            <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#18181B" }}>Code Generation</span>
+                            <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$142.30</span>
                           </div>
                           {/* Cursor accordion — expanded */}
                           <div style={{ border: "1px solid #D4D4D8", borderRadius: 8, background: "#fff", overflow: "hidden" }}>
                             <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "10px 14px", borderBottom: "1px solid #E4E4E7" }}>
                               <ChevronDown size={12} strokeWidth={2} style={{ color: "#71717A" }} />
                               <CursorIcon size={16} />
-                              <span style={{ fontSize: 12, fontWeight: 600, color: "#171717" }}>Cursor</span>
+                              <span style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>Cursor</span>
                               <span style={{ fontSize: 9, color: "#71717A" }}>47 sessions · 3 contributors</span>
-                              <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$142.30</span>
+                              <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$142.30</span>
                             </div>
 
                             {/* Project: BFD Admin Apps */}
                             <div style={{ borderBottom: "1px solid #F4F4F5" }}>
                               <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                 <ChevronDown size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/mark-light.svg" alt="" style={{ height: 11, width: "auto" }} />
+                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
                                 </div>
-                                <span style={{ fontSize: 11, fontWeight: 600, color: "#171717" }}>BFD Admin Apps</span>
+                                <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Admin Apps</span>
                                 <span style={{ fontSize: 9, color: "#71717A" }}>28 sessions</span>
-                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$86.42</span>
+                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$86.42</span>
                               </div>
                               {/* Contributor rows */}
                               <div style={{ padding: "0 14px 6px 56px" }}>
                                 <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "5px 0", borderBottom: "1px solid #F4F4F5" }}>
                                   <div style={{ width: 20, height: 20, borderRadius: "50%", background: "linear-gradient(135deg, #14B8A6, #0891B2)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 7, fontWeight: 700, color: "#fff", flexShrink: 0 }}>KP</div>
-                                  <span style={{ fontSize: 10, fontWeight: 500, color: "#171717" }}>Keith Pattison</span>
+                                  <span style={{ fontSize: 10, fontWeight: 500, color: "#18181B" }}>Keith Pattison</span>
                                   <span style={{ fontSize: 9, color: "#71717A" }}>1.2M tokens</span>
-                                  <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$62.30</span>
+                                  <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$62.30</span>
                                 </div>
                                 {/* Sample events */}
                                 <div style={{ paddingLeft: 26, paddingTop: 4 }}>
@@ -729,7 +729,7 @@ export function PageLayoutsSection() {
                                   ].map((ev, i) => (
                                     <div key={i} style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 9, color: "#71717A", padding: "2px 0" }}>
                                       <span style={{ width: 44, flexShrink: 0 }}>{ev.date}</span>
-                                      <span style={{ fontFamily: "monospace", fontWeight: 600, color: "#171717", width: 40 }}>{ev.cost}</span>
+                                      <span style={{ fontFamily: "monospace", fontWeight: 600, color: "#18181B", width: 40 }}>{ev.cost}</span>
                                       <span style={{ fontFamily: "monospace" }}>{ev.inT}/{ev.outT}</span>
                                       <span style={{ padding: "0 4px", fontSize: 8, fontWeight: 600, borderRadius: 2, background: "#F0EEFF", color: "#5E6AD2" }}>{ev.model}</span>
                                     </div>
@@ -739,7 +739,7 @@ export function PageLayoutsSection() {
                                   <div style={{ width: 20, height: 20, borderRadius: "50%", background: "#E4E4E7", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 7, fontWeight: 700, color: "#71717A", flexShrink: 0 }}>AG</div>
                                   <span style={{ fontSize: 10, fontWeight: 500, color: "#71717A" }}>Background Agent</span>
                                   <span style={{ fontSize: 9, color: "#A1A1AA" }}>400K tokens</span>
-                                  <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$24.12</span>
+                                  <span style={{ fontSize: 10, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$24.12</span>
                                 </div>
                               </div>
                             </div>
@@ -748,12 +748,12 @@ export function PageLayoutsSection() {
                             <div style={{ borderBottom: "1px solid #F4F4F5" }}>
                               <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                 <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/mark-light.svg" alt="" style={{ height: 11, width: "auto" }} />
+                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
                                 </div>
-                                <span style={{ fontSize: 11, fontWeight: 600, color: "#171717" }}>MeetingOS</span>
+                                <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>MeetingOS</span>
                                 <span style={{ fontSize: 9, color: "#71717A" }}>12 sessions</span>
-                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$32.10</span>
+                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$32.10</span>
                               </div>
                             </div>
 
@@ -761,12 +761,12 @@ export function PageLayoutsSection() {
                             <div>
                               <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                 <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#171717", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/mark-light.svg" alt="" style={{ height: 11, width: "auto" }} />
+                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
                                 </div>
-                                <span style={{ fontSize: 11, fontWeight: 600, color: "#171717" }}>BFD Platform</span>
+                                <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Platform</span>
                                 <span style={{ fontSize: 9, color: "#71717A" }}>7 sessions</span>
-                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$23.78</span>
+                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$23.78</span>
                               </div>
                             </div>
                           </div>
@@ -776,8 +776,8 @@ export function PageLayoutsSection() {
                         <div>
                           <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 8 }}>
                             <Server size={13} strokeWidth={1.75} style={{ color: "#71717A" }} />
-                            <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#171717" }}>Infrastructure</span>
-                            <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#171717", marginLeft: "auto" }}>$1,620.00</span>
+                            <span style={{ fontSize: 11, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em", color: "#18181B" }}>Infrastructure</span>
+                            <span style={{ fontSize: 13, fontWeight: 700, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$1,620.00</span>
                           </div>
                           {[
                             { vendor: "aws", label: "AWS", subtitle: "us-east-1 · Month to date", total: "$1,240.00", items: [{ name: "EC2 Instances", cost: "$680.00", pct: "55%" }, { name: "S3 Storage", cost: "$340.00", pct: "27%" }, { name: "CloudFront CDN", cost: "$220.00", pct: "18%" }] },
@@ -792,16 +792,16 @@ export function PageLayoutsSection() {
                                   {vendorIcon(prov.vendor, 16)}
                                 </span>
                                 <div style={{ flex: 1, minWidth: 0 }}>
-                                  <span style={{ fontSize: 12, fontWeight: 600, color: "#171717" }}>{prov.label}</span>
+                                  <span style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>{prov.label}</span>
                                   <p style={{ fontSize: 9, color: "#71717A" }}>{prov.subtitle}</p>
                                 </div>
-                                <span style={{ fontSize: 13, fontWeight: 600, fontFamily: "monospace", color: "#171717", flexShrink: 0 }}>{prov.total}</span>
+                                <span style={{ fontSize: 13, fontWeight: 600, fontFamily: "monospace", color: "#18181B", flexShrink: 0 }}>{prov.total}</span>
                               </div>
                               {idx === 0 && (
                                 <div style={{ borderTop: "1px solid #E4E4E7", padding: "0 14px" }}>
                                   {prov.items.map((item, i) => (
                                     <div key={i} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", padding: "8px 0", borderBottom: i < prov.items.length - 1 ? "1px solid #F4F4F5" : "none" }}>
-                                      <span style={{ fontSize: 11, color: "#171717" }}>{item.name}</span>
+                                      <span style={{ fontSize: 11, color: "#18181B" }}>{item.name}</span>
                                       <div style={{ display: "flex", gap: 8 }}>
                                         {"pct" in item && <span style={{ fontSize: 9, color: "#A1A1AA" }}>{item.pct}</span>}
                                         <span style={{ fontSize: 11, fontFamily: "monospace", color: "#71717A" }}>{item.cost}</span>

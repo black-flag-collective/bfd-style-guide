@@ -16,17 +16,7 @@ export function HeroSection() {
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
             className="pt-10 sm:pt-14 md:pt-16 flex items-center gap-4 sm:gap-5"
           >
-            <img
-              src="/logos/silly-face-dark.png"
-              alt=""
-              aria-hidden="true"
-              className="h-8 w-8 object-contain"
-              style={{ opacity: 0.55 }}
-            />
-            <div className="h-7 sm:h-8 w-px bg-bf-border" />
-            <span className="text-sm sm:text-base font-medium tracking-tight text-bf-muted">
-              Black Flag Design
-            </span>
+            <img src="/logos/bfd-dark.svg" alt="BFD" width={96} height={32} className="h-8 w-auto" />
           </motion.div>
 
           {/* Zone 2: Main content — centered in remaining space */}
