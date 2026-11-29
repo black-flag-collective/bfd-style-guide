@@ -7,8 +7,8 @@ interface Props {
 }
 
 const {
-  title = "Black Flag Design | Brand Guidelines",
-  description = "Black Flag Design brand guidelines — comprehensive visual identity system for software so good you can't help but smile.",
+  title = "BFD | Brand Guidelines",
+  description = "BFD brand guidelines — comprehensive visual identity system for software so good you can't help but smile.",
 } = Astro.props;
 ---
 
@@ -20,12 +20,12 @@ const {
 
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="theme-color" content="#171717" />
+    <meta name="theme-color" content="#18181B" />
 
     <!-- Primary Meta Tags -->
     <title>{title}</title>
     <meta name="description" content={description} />
-    <meta name="author" content="Black Flag Design" />
+    <meta name="author" content="BFD" />
     <meta name="robots" content="index, follow" />
     <meta name="generator" content={Astro.generator} />
 
@@ -34,12 +34,12 @@ const {
     <meta property="og:url" content={Astro.url} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content="Black Flag Design" />
+    <meta property="og:site_name" content="BFD" />
   </head>
   <body>
     <slot />
 
-    <!-- Black Flag feedback widget -->
+    <!-- BFD feedback widget -->
     <script is:inline src="https://widget.blackflag.design/latest/widget.js" data-project-key="bf_854596fcc5281bfe" async></script>
   </body>
 </html>

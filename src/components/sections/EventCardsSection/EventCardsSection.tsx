@@ -641,7 +641,7 @@ const feedbackSamples: FeedbackCardData[] = [
       { time: "2:19 PM", label: "Page captured", detail: "ncee-blueprint.replit.app/admin/events" },
       { time: "2:19 PM", label: "Environment recorded", detail: "1920×1080, Chrome 121, macOS" },
       { time: "2:19 PM", label: "Severity assessed: minor" },
-      { time: "2:19 PM", label: "Received by Black Flag" },
+      { time: "2:19 PM", label: "Received by BFD" },
     ],
   },
   {
@@ -663,7 +663,7 @@ const feedbackSamples: FeedbackCardData[] = [
       { time: "1:35 PM", label: "Transcription completed", detail: "Whisper API, 1.2s" },
       { time: "1:35 PM", label: "Severity assessed: major" },
       { time: "2:00 PM", label: "Status changed to In Progress" },
-      { time: "2:00 PM", label: "Received by Black Flag" },
+      { time: "2:00 PM", label: "Received by BFD" },
     ],
   },
   {
@@ -685,7 +685,7 @@ const feedbackSamples: FeedbackCardData[] = [
       { time: "11:24 AM", label: "Element captured", detail: "button.btn-primary[data-action='save-client']" },
       { time: "11:24 AM", label: "Screenshots taken", detail: "Full page + element crop" },
       { time: "11:24 AM", label: "Severity assessed: minor" },
-      { time: "11:24 AM", label: "Received by Black Flag" },
+      { time: "11:24 AM", label: "Received by BFD" },
     ],
   },
   {
@@ -704,7 +704,7 @@ const feedbackSamples: FeedbackCardData[] = [
       { time: "9:18 AM", label: "Feedback submitted", detail: "Location feedback via widget" },
       { time: "9:18 AM", label: "Location recorded", detail: "Geo coordinates captured" },
       { time: "9:18 AM", label: "Severity assessed: minor" },
-      { time: "9:18 AM", label: "Received by Black Flag" },
+      { time: "9:18 AM", label: "Received by BFD" },
     ],
   },
   {
@@ -724,7 +724,7 @@ const feedbackSamples: FeedbackCardData[] = [
       { time: "12:45 PM", label: "Document reference captured" },
       { time: "12:45 PM", label: "Severity assessed: major" },
       { time: "1:15 PM", label: "Status changed to In Progress" },
-      { time: "1:15 PM", label: "Received by Black Flag" },
+      { time: "1:15 PM", label: "Received by BFD" },
     ],
   },
 ];

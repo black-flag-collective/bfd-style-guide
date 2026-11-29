@@ -129,7 +129,7 @@ Caption          0.75rem (12px) / LH 1    / weight 500  / UPPERCASE / 0.1em trac
 
 1. **Hierarchy through weight and tracking.** h2 and h3 are close in size — weight (400 vs 500) and tracking differentiate them.
 2. **Only Captions are uppercase.** Everything else is sentence case.
-3. **Brand name is Title Case:** "Black Flag Design" (never all-caps or all-lowercase).
+3. **Company name:** BFD. Keep these three letters uppercase.
 4. **Tight negative tracking** on headings (-0.02em to -0.01em) for a confident feel.
 5. **Colors:** Light backgrounds → bf-text (#171717). Dark backgrounds → bf-dark-text (#F2F2F2).
 
@@ -239,3 +239,7 @@ To add a new color (example: "Info Blue" `#3B82F6`):
 
 - [Architecture](../architecture/SKILL.md) — Why Tailwind v4, why two token layers
 - [Components](../components/SKILL.md) — How components consume design tokens
+
+## Current brand authority
+
+The company is BFD; the official wordmark is the only mark. The flag, ensign and full-name lockup are retired. Follow https://bfd.studio: Montserrat, ink #18181B on #F4F4F5, accents #2759D6/#EE6950/#EAC74D. The authoritative implementation values are in `src/styles/global.css`; semantic UI state colors are not additional brand marks.

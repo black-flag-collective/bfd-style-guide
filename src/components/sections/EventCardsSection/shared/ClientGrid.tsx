@@ -13,10 +13,10 @@ export interface ClientData {
 
 export const CLIENTS: ClientData[] = [
   {
-    name: "Black Flag",
+    name: "BFD",
     slug: "black-flag",
-    logoUrl: "https://www.google.com/s2/favicons?domain=blackflag.design&sz=128",
-    description: "Black Flag Design — Internal projects and tools",
+    logoUrl: "/logos/bfd-dark.svg",
+    description: "BFD — Internal projects and tools",
     websiteUrl: "https://blackflag.design",
   },
   {

@@ -9,7 +9,7 @@
 
 ## What This Project Is
 
-The Black Flag Design Style Guide is a **single-page brand guidelines application** that documents the visual identity system for Black Flag Design. It shows logo variants, the color palette (organized by 80-10-10 rule), typography scale, motion principles, component patterns, and voice & tone guidelines.
+The BFD Style Guide is a **single-page brand guidelines application** that documents the visual identity system for BFD. It shows logo variants, the color palette (organized by 80-10-10 rule), typography scale, motion principles, component patterns, and voice & tone guidelines.
 
 It is a **static site** — no database, no API, no authentication, no server-side logic. It generates HTML/CSS/JS at build time and serves them from a CDN.
 

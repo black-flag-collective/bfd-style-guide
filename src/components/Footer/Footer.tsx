@@ -15,10 +15,10 @@ export function Footer() {
           >
             <div className="flex items-center gap-4">
               <BrandLogo variant="light" size="sm" className="h-6" />
-              <span className="font-semibold text-xl text-bf-bg tracking-tight">Black Flag Design</span>
+              <span className="font-semibold text-xl text-bf-bg tracking-tight">BFD</span>
             </div>
             <div className="text-sm text-bf-bg/50 font-mono">
-              &copy; {new Date().getFullYear()} Black Flag Design. All rights reserved.
+              &copy; {new Date().getFullYear()} BFD. All rights reserved.
             </div>
           </motion.div>
         </div>

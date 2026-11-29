@@ -28,11 +28,9 @@ function CursorWatermark({ size = 20 }: { size?: number }) {
   );
 }
 
-function BlackFlagWatermark({ size = 20 }: { size?: number }) {
+function BfdWatermark({ size = 20 }: Readonly<{ size?: number }>) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
-      <path d="M4 2v20M4 4h12l-3 4 3 4H4" />
-    </svg>
+    <img src="/logos/bfd-dark.svg" alt="BFD" width={size * 2097 / 700} height={size} />
   );
 }
 
@@ -40,7 +38,7 @@ const vendorIcons: Record<VendorType, React.FC<{ size?: number }>> = {
   github: ({ size }) => <GitHubLight size={size ?? 20} />,
   linear: LinearWatermark,
   cursor: CursorWatermark,
-  blackflag: BlackFlagWatermark,
+  blackflag: BfdWatermark,
 };
 
 interface VendorWatermarkProps {
@@ -56,7 +54,7 @@ export function VendorWatermark({ vendor, active = false, className = "" }: Vend
   return (
     <div
       className={className}
-      style={{ opacity: active ? 1 : 0.85, transition: "opacity 200ms ease" }}
+      style={{ flexShrink: 0, opacity: active ? 1 : 0.85, transition: "opacity 200ms ease" }}
     >
       <Icon size={20} />
     </div>

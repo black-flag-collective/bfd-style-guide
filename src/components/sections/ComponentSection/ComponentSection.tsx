@@ -18,28 +18,28 @@ const lightVariants: BtnVariant[] = [
     name: "Solid",
     desc: "Primary action — highest emphasis",
     label: "Save changes",
-    base:  { backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717" },
+    base:  { backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B" },
     hover: { backgroundColor: "#333333" },
   },
   {
     name: "Outline",
     desc: "Secondary action — medium emphasis",
     label: "Cancel",
-    base:  { backgroundColor: "transparent", color: "#171717", border: "2px solid #171717" },
+    base:  { backgroundColor: "transparent", color: "#18181B", border: "2px solid #18181B" },
     hover: { backgroundColor: "rgba(23,23,23,0.06)" },
   },
   {
     name: "Ghost",
     desc: "Tertiary action — low emphasis",
     label: "Learn more",
-    base:  { backgroundColor: "transparent", color: "#171717", border: "2px solid transparent" },
+    base:  { backgroundColor: "transparent", color: "#18181B", border: "2px solid transparent" },
     hover: { backgroundColor: "rgba(23,23,23,0.07)" },
   },
   {
     name: "Link",
     desc: "Inline / inline-text action",
     label: "View details →",
-    base:  { backgroundColor: "transparent", color: "#171717", border: "2px solid transparent", textDecoration: "underline", textUnderlineOffset: "4px", textDecorationColor: "rgba(23,23,23,0.3)" },
+    base:  { backgroundColor: "transparent", color: "#18181B", border: "2px solid transparent", textDecoration: "underline", textUnderlineOffset: "4px", textDecorationColor: "rgba(23,23,23,0.3)" },
     hover: { textDecorationColor: "rgba(23,23,23,0.8)" },
   },
 ];
@@ -49,7 +49,7 @@ const darkVariants: BtnVariant[] = [
   {
     name: "Solid",
     label: "Save changes",
-    base:  { backgroundColor: "#FAFAFA", color: "#171717", border: "2px solid #FAFAFA" },
+    base:  { backgroundColor: "#FAFAFA", color: "#18181B", border: "2px solid #FAFAFA" },
     hover: { backgroundColor: "#E5E5E5" },
   },
   {
@@ -105,7 +105,7 @@ const semanticButtons = [
   {
     name: "Success",
     desc: "Confirmation / completion",
-    solidBase:   { backgroundColor: "#171717", color: "#5AE09A", border: "2px solid #5AE09A" },
+    solidBase:   { backgroundColor: "#18181B", color: "#5AE09A", border: "2px solid #5AE09A" },
     solidHover:  { backgroundColor: "rgba(90,224,154,0.12)" },
     outlineBase:  { backgroundColor: "transparent", color: "#2BB5A0", border: "2px solid #2BB5A0" },
     outlineHover: { backgroundColor: "rgba(43,181,160,0.07)" },
@@ -210,7 +210,7 @@ export function ComponentSection() {
 
                 {/* ── Dark surface context ── */}
                 <p className="text-[10px] font-semibold uppercase tracking-widest text-bf-muted mb-3">Dark surface</p>
-                <div className="rounded-xl overflow-x-auto mb-8" style={{ backgroundColor: "#171717", border: "2px solid #171717" }}>
+                <div className="rounded-xl overflow-x-auto mb-8" style={{ backgroundColor: "#18181B", border: "2px solid #18181B" }}>
                   <div className="p-6 min-w-[520px]">
                     <div className="grid grid-cols-[72px_1fr_1fr_1fr_1fr] gap-3 mb-4">
                       <div />
@@ -252,7 +252,7 @@ export function ComponentSection() {
                         el: (
                           <motion.button
                             className="inline-flex items-center justify-center font-medium tracking-wide"
-                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717" }}
+                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B" }}
                             whileHover={{ backgroundColor: "#333333" }}
                             whileTap={{ scale: 0.97 }}
                             transition={{ duration: 0.15 }}
@@ -264,7 +264,7 @@ export function ComponentSection() {
                         el: (
                           <motion.button
                             className="inline-flex items-center justify-center font-medium tracking-wide ring-2 ring-offset-2"
-                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717", outline: "none", boxShadow: "0 0 0 2px #F4F4F5, 0 0 0 4px #171717" }}
+                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B", outline: "none", boxShadow: "0 0 0 2px #F4F4F5, 0 0 0 4px #18181B" }}
                             whileTap={{ scale: 0.97 }}
                             transition={{ duration: 0.15 }}
                           >Focused</motion.button>
@@ -276,7 +276,7 @@ export function ComponentSection() {
                           <button
                             disabled
                             className="inline-flex items-center justify-center font-medium tracking-wide cursor-not-allowed"
-                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717", opacity: 0.3 }}
+                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B", opacity: 0.3 }}
                           >Disabled</button>
                         ),
                       },
@@ -285,7 +285,7 @@ export function ComponentSection() {
                         el: (
                           <motion.button
                             className="inline-flex items-center justify-center gap-2 font-medium tracking-wide"
-                            style={{ height: 40, paddingLeft: 20, paddingRight: 20, fontSize: 13, borderRadius: 6, backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717" }}
+                            style={{ height: 40, paddingLeft: 20, paddingRight: 20, fontSize: 13, borderRadius: 6, backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B" }}
                             whileHover={{ backgroundColor: "#333333" }}
                             whileTap={{ scale: 0.97 }}
                             transition={{ duration: 0.15 }}
@@ -303,7 +303,7 @@ export function ComponentSection() {
                         el: (
                           <motion.button
                             className="inline-flex items-center justify-center gap-2 font-medium tracking-wide"
-                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717" }}
+                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B" }}
                             whileHover={{ backgroundColor: "#333333" }}
                             whileTap={{ scale: 0.97 }}
                             transition={{ duration: 0.15 }}
@@ -317,7 +317,7 @@ export function ComponentSection() {
                         el: (
                           <motion.button
                             className="inline-flex items-center justify-center gap-2 font-medium tracking-wide"
-                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717" }}
+                            style={{ height: 40, paddingLeft: 16, paddingRight: 16, fontSize: 13, borderRadius: 6, backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B" }}
                             whileHover={{ backgroundColor: "#333333" }}
                             whileTap={{ scale: 0.97 }}
                             transition={{ duration: 0.15 }}
@@ -378,7 +378,7 @@ export function ComponentSection() {
                           {/* Solid icon */}
                           <motion.button
                             className="inline-flex items-center justify-center"
-                            style={{ width: s.size, height: s.size, borderRadius: s.radius, backgroundColor: "#171717", color: "#FAFAFA", border: "2px solid #171717" }}
+                            style={{ width: s.size, height: s.size, borderRadius: s.radius, backgroundColor: "#18181B", color: "#FAFAFA", border: "2px solid #18181B" }}
                             whileHover={{ backgroundColor: "#333333" }}
                             whileTap={{ scale: 0.93 }}
                             transition={{ duration: 0.15 }}
@@ -388,7 +388,7 @@ export function ComponentSection() {
                           {/* Outline icon */}
                           <motion.button
                             className="inline-flex items-center justify-center"
-                            style={{ width: s.size, height: s.size, borderRadius: s.radius, backgroundColor: "transparent", color: "#171717", border: "2px solid #171717" }}
+                            style={{ width: s.size, height: s.size, borderRadius: s.radius, backgroundColor: "transparent", color: "#18181B", border: "2px solid #18181B" }}
                             whileHover={{ backgroundColor: "rgba(23,23,23,0.06)" }}
                             whileTap={{ scale: 0.93 }}
                             transition={{ duration: 0.15 }}
@@ -398,7 +398,7 @@ export function ComponentSection() {
                           {/* Ghost icon */}
                           <motion.button
                             className="inline-flex items-center justify-center"
-                            style={{ width: s.size, height: s.size, borderRadius: s.radius, backgroundColor: "transparent", color: "#171717", border: "2px solid transparent" }}
+                            style={{ width: s.size, height: s.size, borderRadius: s.radius, backgroundColor: "transparent", color: "#18181B", border: "2px solid transparent" }}
                             whileHover={{ backgroundColor: "rgba(23,23,23,0.07)" }}
                             whileTap={{ scale: 0.93 }}
                             transition={{ duration: 0.15 }}
@@ -476,7 +476,7 @@ export function ComponentSection() {
                 <p className="mb-4 max-w-2xl text-sm text-bf-muted">A card should answer what this is, who it belongs to, and where it opens. Use the actual client or product mark on a solid surface. A print-color wash can support a missing-logo fallback, but cannot replace an available mark.</p>
                 <a href="https://app.blackflag.design/admin/projects" className="mb-6 flex max-w-md items-start gap-4 rounded-lg border border-bf-border bg-bf-paper p-4 text-bf-text no-underline transition-colors hover:border-bf-text focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-bf-cobalt">
                   <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-md border border-bf-border bg-white p-2"><img src="/logos/bfd-dark.svg" alt="BFD" className="h-full w-full object-contain" /></span>
-                  <span className="min-w-0 flex-1"><strong className="block text-sm">Shared workspace</strong><span className="mt-1 block text-xs text-bf-muted">Black Flag Design</span><span className="mt-3 block text-xs leading-relaxed text-bf-muted">Find project owners, recent work, and the next result.</span></span>
+                  <span className="min-w-0 flex-1"><strong className="block text-sm">Shared workspace</strong><span className="mt-1 block text-xs text-bf-muted">BFD</span><span className="mt-3 block text-xs leading-relaxed text-bf-muted">Find project owners, recent work, and the next result.</span></span>
                   <ArrowRight aria-hidden="true" size={16} className="mt-1 shrink-0" />
                 </a>
                 <details className="rounded-lg border border-bf-border bg-bf-bg p-4">

@@ -18,11 +18,9 @@ function CursorIcon({ size = 12 }: { size?: number }) {
   );
 }
 
-function BlackFlagIcon({ size = 12 }: { size?: number }) {
+function BfdWordmark({ size = 12 }: Readonly<{ size?: number }>) {
   return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor">
-      <path d="M4 2v20M4 4h12l-3 4 3 4H4" />
-    </svg>
+    <img src="/logos/bfd-dark.svg" alt="BFD" width={size * 2097 / 700} height={size} />
   );
 }
 
@@ -30,7 +28,7 @@ const sourceIcons: Record<SourceType, React.FC<{ size?: number }>> = {
   github: ({ size }) => <GitHubLight size={size ?? 12} />,
   linear: LinearIcon,
   cursor: CursorIcon,
-  feedback: BlackFlagIcon,
+  feedback: BfdWordmark,
   commit: ({ size }) => <GitHubLight size={size ?? 12} />,
 };
 
@@ -45,7 +43,7 @@ export function SourcePip({ source, className = "" }: SourcePipProps) {
   const Icon = sourceIcons[source];
   return (
     <div
-      className={`absolute -bottom-0.5 -right-0.5 flex h-5 w-5 items-center justify-center rounded-full border-2 border-bf-paper bg-bf-bg text-bf-text ${className}`}
+      className={`absolute -bottom-0.5 -right-0.5 flex h-5 ${source === "feedback" ? "w-10" : "w-5"} items-center justify-center rounded-full border-2 border-bf-paper bg-bf-bg text-bf-text ${className}`}
     >
       <Icon size={10} />
     </div>

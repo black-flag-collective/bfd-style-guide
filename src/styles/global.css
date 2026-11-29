@@ -2,7 +2,7 @@
 @import "tailwindcss";
 
 /* ======================================
- * BLACK FLAG DESIGN BRAND SYSTEM
+ * BFD BRAND SYSTEM
  * Design tokens via Tailwind v4 @theme
  * ====================================== */
 
@@ -16,14 +16,14 @@
   --color-bf-bg: #F4F4F5;
   --color-bf-surface: #E4E4E7;
   --color-bf-paper: #FAFAFA;
-  --color-bf-text: #171717;
+  --color-bf-text: #18181B;
   --color-bf-muted: #71717A;
   --color-bf-border: #D4D4D8;
 
   /* ACCENT (15%) — "The Officers"
-     Brand identity. The black flag itself. */
+     Brand identity. The BFD wordmark. */
   --color-bf-accent: #18181B;
-  --color-bf-button: #171717;
+  --color-bf-button: #18181B;
   --color-bf-button-text: #FAFAFA;
 
   /* CREW STATE COLORS (25%) — "The Crew"
@@ -83,11 +83,11 @@
   --bf-bg: #F4F4F5;
   --bf-surface: #E4E4E7;
   --bf-paper: #FAFAFA;
-  --bf-text: #171717;
+  --bf-text: #18181B;
   --bf-muted: #71717A;
   --bf-border: #D4D4D8;
   --bf-accent: #18181B;
-  --bf-button: #171717;
+  --bf-button: #18181B;
   --bf-button-text: #FAFAFA;
 
   --bf-gold: #FFC800;
@@ -250,13 +250,13 @@
  * bg-bf-text / text-bf-button-text utilities.
  * ====================================== */
 .btn-active {
-  background-color: #171717 !important;
+  background-color: #18181B !important;
   color: #FAFAFA !important;
 }
 .btn-active-border {
-  background-color: #171717 !important;
+  background-color: #18181B !important;
   color: #FAFAFA !important;
-  border-color: #171717 !important;
+  border-color: #18181B !important;
 }
 .btn-destructive {
   background-color: #E04848 !important;
