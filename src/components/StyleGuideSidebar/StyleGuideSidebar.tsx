@@ -9,6 +9,7 @@ import {
   IconLayersIntersect,
   IconMessageCircle,
   IconPalette,
+  IconPhoto,
   IconPlayerPlay,
   IconTable,
   IconTemplate,
@@ -32,7 +33,7 @@ function useIsDesktop() {
 type SidebarIcon = typeof IconTypography;
 
 const sectionItems: Array<{ name: string; icon: SidebarIcon; href: string }> = [
-  { name: "Logo", icon: IconTypography, href: "#logo" },
+  { name: "Logo", icon: IconPhoto, href: "#logo" },
   { name: "Colors", icon: IconPalette, href: "#colors" },
   { name: "Typography", icon: IconTypography, href: "#typography" },
   { name: "Motion", icon: IconPlayerPlay, href: "#motion" },

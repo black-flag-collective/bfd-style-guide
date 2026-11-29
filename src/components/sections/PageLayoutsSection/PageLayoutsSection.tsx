@@ -106,7 +106,7 @@ function MiniSidebar({ activeIdx = 0 }: { activeIdx?: number }) {
         borderRight: "1px solid #bdbdbd",
       }}
     >
-      <div style={{ height: 28, width: 28, marginBottom: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <div style={{ height: 28, width: 40, marginBottom: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
         <img src="/logos/bfd-dark.svg" alt="" style={{ width: 40, height: "auto" }} />
       </div>
       {sidebarItems.map((item, i) => {
@@ -382,8 +382,8 @@ export function PageLayoutsSection() {
                                 {p.costThisWeek.replace("$", "")}
                               </span>
                               <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 6 }}>
-                                <div style={{ width: 24, height: 24, borderRadius: 5, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 30, height: "auto" }} />
+                                <div style={{ width: 44, height: 24, borderRadius: 5, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 36, height: "auto" }} />
                                 </div>
                                 <span style={{ fontSize: 12, fontWeight: 600, color: "#18181B" }}>{p.name}</span>
                               </div>
@@ -440,7 +440,7 @@ export function PageLayoutsSection() {
                           <ClientBreadcrumb project="BFD Admin Apps" />
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                          <div style={{ width: 28, height: 28, borderRadius: 6, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                          <div style={{ width: 44, height: 28, borderRadius: 6, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
                             <img src="/logos/bfd-light.svg" alt="" style={{ width: 36, height: "auto" }} />
                           </div>
                           <span style={{ fontSize: isMobile ? 15 : 18, fontWeight: 600, color: "#18181B", letterSpacing: "-0.01em" }}>BFD Admin Apps</span>
@@ -707,8 +707,8 @@ export function PageLayoutsSection() {
                             <div style={{ borderBottom: "1px solid #F4F4F5" }}>
                               <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                 <ChevronDown size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
+                                <div style={{ width: 40, height: 18, borderRadius: 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 32, height: "auto" }} />
                                 </div>
                                 <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Admin Apps</span>
                                 <span style={{ fontSize: 9, color: "#71717A" }}>28 sessions</span>

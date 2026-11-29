@@ -11,8 +11,8 @@ export function CollapsedProjectExample({ name, sessions, cost, compact = false 
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
       <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-      <div style={{ width: size, height: size, borderRadius: compact ? 3 : 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-        <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
+      <div style={{ width: 40, height: size, borderRadius: compact ? 3 : 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+        <img src="/logos/bfd-light.svg" alt="" style={{ width: 32, height: "auto" }} />
       </div>
       <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>{name}</span>
       <span style={{ fontSize: 9, color: "#71717A" }}>{sessions} sessions</span>

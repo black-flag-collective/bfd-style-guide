@@ -68,7 +68,7 @@ function MiniSidebar({ activeIdx = 0 }: { activeIdx?: number }) {
   ];
   return (
     <div style={{ width: 48, flexShrink: 0, display: "flex", flexDirection: "column", alignItems: "center", paddingTop: 8, backgroundImage: "linear-gradient(to bottom, #ececec, #dfdfdf)", borderRight: "1px solid #bdbdbd" }}>
-      <div style={{ height: 28, width: 28, marginBottom: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
+      <div style={{ height: 28, width: 40, marginBottom: 10, display: "flex", alignItems: "center", justifyContent: "center" }}>
         <img src="/logos/bfd-dark.svg" alt="" style={{ width: 40, height: "auto" }} />
       </div>
       {items.map((item, i) => {
@@ -275,8 +275,8 @@ export function ComplexComponentsSection() {
                               <div style={{ borderBottom: "1px solid #F4F4F5" }}>
                                 <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
                                   <ChevronDown size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                    <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
+                                  <div style={{ width: 40, height: 16, borderRadius: 3, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                                    <img src="/logos/bfd-light.svg" alt="" style={{ width: 32, height: "auto" }} />
                                   </div>
                                   <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Admin Apps</span>
                                   <span style={{ fontSize: 9, color: "#71717A" }}>28 sessions</span>
