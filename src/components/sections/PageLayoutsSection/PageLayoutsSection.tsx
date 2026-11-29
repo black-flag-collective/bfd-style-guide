@@ -40,7 +40,7 @@ import { CLIENTS } from "../EventCardsSection/shared/ClientGrid";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
-function ClientBreadcrumb({ clientOnly = false, project }: { clientOnly?: boolean; project?: string }) {
+function ClientBreadcrumb({ clientOnly = false, project }: Readonly<{ clientOnly?: boolean; project?: string }>) {
   return (
     <nav style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 10, color: "#71717A", marginBottom: 4 }}>
       <span>Clients</span>

@@ -28,7 +28,7 @@ function CursorWatermark({ size = 20 }: { size?: number }) {
   );
 }
 
-function BfdWatermark({ size = 20 }: { size?: number }) {
+function BfdWatermark({ size = 20 }: Readonly<{ size?: number }>) {
   return (
     <img src="/logos/bfd-dark.svg" alt="BFD" width={size * 2097 / 700} height={size} />
   );

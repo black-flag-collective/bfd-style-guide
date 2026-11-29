@@ -1,12 +1,12 @@
 import { ChevronRight } from "lucide-react";
 
 /** Shared collapsed project row in the cost examples. */
-export function CollapsedProjectExample({ name, sessions, cost, compact = false }: {
+export function CollapsedProjectExample({ name, sessions, cost, compact = false }: Readonly<{
   name: string;
   sessions: number;
   cost: string;
   compact?: boolean;
-}) {
+}>) {
   const size = compact ? 16 : 18;
   return (
     <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
