@@ -1,3 +1,4 @@
+import { CollapsedProjectExample } from "../CollapsedProjectExample";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -315,27 +316,11 @@ export function ComplexComponentsSection() {
                               </div>
                               {/* Project: MeetingOS (collapsed) */}
                               <div style={{ borderBottom: "1px solid #F4F4F5" }}>
-                                <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
-                                  <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                    <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
-                                  </div>
-                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>MeetingOS</span>
-                                  <span style={{ fontSize: 9, color: "#71717A" }}>12 sessions</span>
-                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$32.10</span>
-                                </div>
+                                <CollapsedProjectExample name="MeetingOS" sessions={12} cost="$32.10" compact />
                               </div>
                               {/* Project: BFD Platform (collapsed) */}
                               <div>
-                                <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
-                                  <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                  <div style={{ width: 16, height: 16, borderRadius: 3, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                    <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
-                                  </div>
-                                  <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Platform</span>
-                                  <span style={{ fontSize: 9, color: "#71717A" }}>7 sessions</span>
-                                  <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$23.78</span>
-                                </div>
+                                <CollapsedProjectExample name="BFD Platform" sessions={7} cost="$23.78" compact />
                               </div>
                             </motion.div>
                           )}
@@ -549,27 +534,27 @@ export function ComplexComponentsSection() {
                       <div style={{ flex: 1, background: "#FAFAFA", padding: isMobile ? 12 : 16, overflowY: "auto" }}>
                         <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                           <div>
-                            <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>API Key</label>
+                            <span style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>API Key</span>
                             <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center" }}>
                               <span style={{ fontSize: 12, fontFamily: "monospace", color: "#71717A" }}>ghp_xxxx...xxxx</span>
                             </div>
                           </div>
                           <div>
-                            <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Webhook URL</label>
+                            <span style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Webhook URL</span>
                             <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center" }}>
                               <span style={{ fontSize: 12, fontFamily: "monospace", color: "#71717A" }}>https://api.blackflag.dev/hooks/gh</span>
                             </div>
                           </div>
                           <div style={{ display: "grid", gridTemplateColumns: isMobile ? "1fr" : "1fr 1fr", gap: 8 }}>
                             <div>
-                              <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Organization</label>
+                              <span style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Organization</span>
                               <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center", justifyContent: "space-between" }}>
                                 <span style={{ fontSize: 12, color: "#18181B" }}>black-flag</span>
                                 <ChevronDown size={11} style={{ color: "#71717A" }} />
                               </div>
                             </div>
                             <div>
-                              <label style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Sync Interval</label>
+                              <span style={{ display: "block", fontSize: 10, fontWeight: 500, color: "#18181B", marginBottom: 3 }}>Sync Interval</span>
                               <div style={{ height: 32, borderRadius: 5, border: "1px solid #D4D4D8", background: "#fff", padding: "0 10px", display: "flex", alignItems: "center" }}>
                                 <span style={{ fontSize: 12, color: "#18181B" }}>5 minutes</span>
                               </div>

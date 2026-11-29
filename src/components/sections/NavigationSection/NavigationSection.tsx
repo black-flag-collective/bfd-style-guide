@@ -83,6 +83,48 @@ function getInitials(name: string): string {
   return words.slice(0, 2).map(word => word[0]).join("").toUpperCase();
 }
 
+const sidebarSpecs: Record<Device, string[][]> = {
+  desktop: [
+                          ["Icons", "@tabler/icons-react · size 20 · stroke 1.75"],
+                          ["Width", "Stable 208 px · icon + visible label"],
+                          ["Trigger", "Click a destination; no hover expansion"],
+                          ["Frame bg", "linear-gradient(to bottom, #ececec, #dfdfdf)"],
+                          ["Frame border", "1px solid #bdbdbd"],
+                          ["Active fill", "linear-gradient(to bottom, #fafafa, #ececec)"],
+                          ["Active border", "1px solid #c4c4c4"],
+                          ["Active shadow", "inset 0 1px 0 rgba(255,255,255,0.8)"],
+                          ["Active bar", "3 px left · bg-foreground · rounded-r-full"],
+                          ["Inactive text", "rgba(23,23,23,0.55)"],
+                          ["Hover", "bg-white/45 · color rgba(23,23,23,0.85)"],
+                          ["Logo", "BFD wordmark, visible with destinations"],
+                          ["Footer", "1px solid #bdbdbd divider · reserved space"],
+                        ],
+  tablet: [
+                          ["Width", "w-16 (64 px) · permanently collapsed"],
+                          ["Hover expand", "Never; sidebar width is stable"],
+                          ["Logo", "bfd-dark.svg · w-8 · natural ratio"],
+                          ["Trigger", "Tap icon to navigate (no expand)"],
+                          ["Active state", "Same gradient + accent bar as desktop"],
+                          ["Frame bg", "Same chrome gradient as desktop"],
+                          ["Content area", "Full remaining width"],
+                          ["Breakpoint", "768 px – 1024 px"],
+                        ],
+  mobile: [
+                          ["Width", "w-64 (256 px) · always expanded"],
+                          ["Trigger", "Logo mark tap → slide-in"],
+                          ["Close", "✕ button + overlay backdrop tap"],
+                          ["Overlay", "bg-black/50 · inset 0"],
+                          ["Slide easing", "300ms ease-in-out"],
+                          ["Position", "fixed · left 0 · full height"],
+                          ["z-index", "50 (sidebar) · 40 (overlay)"],
+                          ["Header", "bfd-dark.svg + close icon"],
+                          ["Active state", "Same gradient + accent bar as desktop"],
+                          ["Footer", "Same divider + reserved space"],
+                          ["Border", "border-right 1px solid #bdbdbd"],
+                          ["Background", "#FFFFFF (clean, no gradient)"],
+                        ],
+};
+
 export function NavigationSection() {
   const [activeSidebarItem, setActiveSidebarItem] = useState(0);
   const [activeDetailTab, setActiveDetailTab] = useState(0);
@@ -279,51 +321,10 @@ export function NavigationSection() {
                 {/* Spec card — context-sensitive to active tab */}
                 <div className="bg-bf-paper rounded-xl border-2 border-bf-border p-6 space-y-3">
                   <p className="text-xs font-black text-bf-text uppercase tracking-wider">
-                    {sidebarDevice === "desktop" ? "Desktop Sidebar Spec" : sidebarDevice === "tablet" ? "Tablet Sidebar Spec" : "Mobile Sidebar Spec"}
+                    {{ desktop: "Desktop", tablet: "Tablet", mobile: "Mobile" }[sidebarDevice]} Sidebar Spec
                   </p>
                   <div className="grid grid-cols-[6rem_1fr] sm:grid-cols-[8rem_1fr] gap-x-3 sm:gap-x-6 gap-y-2 text-sm">
-                    {(sidebarDevice === "desktop"
-                      ? [
-                          ["Icons", "@tabler/icons-react · size 20 · stroke 1.75"],
-                          ["Width", "Stable 208 px · icon + visible label"],
-                          ["Trigger", "Click a destination; no hover expansion"],
-                          ["Frame bg", "linear-gradient(to bottom, #ececec, #dfdfdf)"],
-                          ["Frame border", "1px solid #bdbdbd"],
-                          ["Active fill", "linear-gradient(to bottom, #fafafa, #ececec)"],
-                          ["Active border", "1px solid #c4c4c4"],
-                          ["Active shadow", "inset 0 1px 0 rgba(255,255,255,0.8)"],
-                          ["Active bar", "3 px left · bg-foreground · rounded-r-full"],
-                          ["Inactive text", "rgba(23,23,23,0.55)"],
-                          ["Hover", "bg-white/45 · color rgba(23,23,23,0.85)"],
-                          ["Logo", "BFD wordmark, visible with destinations"],
-                          ["Footer", "1px solid #bdbdbd divider · reserved space"],
-                        ]
-                      : sidebarDevice === "tablet"
-                      ? [
-                          ["Width", "w-16 (64 px) · permanently collapsed"],
-                          ["Hover expand", "Never; sidebar width is stable"],
-                          ["Logo", "bfd-dark.svg · w-8 · natural ratio"],
-                          ["Trigger", "Tap icon to navigate (no expand)"],
-                          ["Active state", "Same gradient + accent bar as desktop"],
-                          ["Frame bg", "Same chrome gradient as desktop"],
-                          ["Content area", "Full remaining width"],
-                          ["Breakpoint", "768 px – 1024 px"],
-                        ]
-                      : [
-                          ["Width", "w-64 (256 px) · always expanded"],
-                          ["Trigger", "Logo mark tap → slide-in"],
-                          ["Close", "✕ button + overlay backdrop tap"],
-                          ["Overlay", "bg-black/50 · inset 0"],
-                          ["Slide easing", "300ms ease-in-out"],
-                          ["Position", "fixed · left 0 · full height"],
-                          ["z-index", "50 (sidebar) · 40 (overlay)"],
-                          ["Header", "bfd-dark.svg + close icon"],
-                          ["Active state", "Same gradient + accent bar as desktop"],
-                          ["Footer", "Same divider + reserved space"],
-                          ["Border", "border-right 1px solid #bdbdbd"],
-                          ["Background", "#FFFFFF (clean, no gradient)"],
-                        ]
-                    ).map(([label, value]) => (
+                    {sidebarSpecs[sidebarDevice].map(([label, value]) => (
                       <Fragment key={label}>
                         <span className="text-bf-muted">{label}</span>
                         <span className="font-mono text-bf-text text-xs">

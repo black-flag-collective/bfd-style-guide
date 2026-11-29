@@ -1,3 +1,4 @@
+import { CollapsedProjectExample } from "../CollapsedProjectExample";
 import { useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -38,6 +39,27 @@ import { DeviceFrame } from "@/components/DeviceFrame/DeviceFrame";
 import { CLIENTS } from "../EventCardsSection/shared/ClientGrid";
 
 const ease = [0.16, 1, 0.3, 1] as const;
+
+function ClientBreadcrumb({ clientOnly = false, project }: { clientOnly?: boolean; project?: string }) {
+  return (
+    <nav style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 10, color: "#71717A", marginBottom: 4 }}>
+      <span>Clients</span>
+      <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
+      {clientOnly ? (
+        <span style={{ color: "#18181B", fontWeight: 500 }}>BFD</span>
+      ) : (
+        <span style={{ display: "inline-flex", alignItems: "center", gap: 3 }}>
+          <img src="/logos/bfd-dark.svg" alt="" style={{ width: 11, height: 11, borderRadius: 2 }} />
+          <span>BFD</span>
+        </span>
+      )}
+      {project && <>
+        <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
+        <span style={{ color: "#18181B", fontWeight: 500 }}>{project}</span>
+      </>}
+    </nav>
+  );
+}
 
 function CursorIcon({ size = 14 }: { size?: number }) {
   return (
@@ -307,11 +329,7 @@ export function PageLayoutsSection() {
                       {/* Chrome header */}
                       <div style={{ backgroundImage: "linear-gradient(to bottom, #ececec, #dfdfdf)", borderBottom: "1px solid #bdbdbd", padding: isMobile ? "10px 12px" : "12px 16px" }}>
                         {!isMobile && (
-                          <nav style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 10, color: "#71717A", marginBottom: 4 }}>
-                            <span>Clients</span>
-                            <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
-                            <span style={{ color: "#18181B", fontWeight: 500 }}>BFD</span>
-                          </nav>
+                          <ClientBreadcrumb clientOnly />
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                           <img
@@ -419,16 +437,7 @@ export function PageLayoutsSection() {
                       {/* Chrome header */}
                       <div style={{ backgroundImage: "linear-gradient(to bottom, #ececec, #dfdfdf)", borderBottom: "1px solid #bdbdbd", padding: isMobile ? "10px 12px" : "12px 16px" }}>
                         {!isMobile && (
-                          <nav style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 10, color: "#71717A", marginBottom: 4 }}>
-                            <span>Clients</span>
-                            <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
-                            <span style={{ display: "inline-flex", alignItems: "center", gap: 3 }}>
-                              <img src="/logos/bfd-dark.svg" alt="" style={{ width: 11, height: 11, borderRadius: 2 }} />
-                              BFD
-                            </span>
-                            <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
-                            <span style={{ color: "#18181B", fontWeight: 500 }}>BFD Admin Apps</span>
-                          </nav>
+                          <ClientBreadcrumb project="BFD Admin Apps" />
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                           <div style={{ width: 28, height: 28, borderRadius: 6, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
@@ -647,14 +656,7 @@ export function PageLayoutsSection() {
                       {/* Chrome header */}
                       <div style={{ backgroundImage: "linear-gradient(to bottom, #ececec, #dfdfdf)", borderBottom: "1px solid #bdbdbd", padding: isMobile ? "10px 12px" : "12px 16px" }}>
                         {!isMobile && (
-                          <nav style={{ display: "flex", alignItems: "center", gap: 4, fontSize: 10, color: "#71717A", marginBottom: 4 }}>
-                            <span>Clients</span>
-                            <ChevronRight size={10} strokeWidth={2} style={{ color: "#D4D4D8" }} />
-                            <span style={{ display: "inline-flex", alignItems: "center", gap: 3 }}>
-                              <img src="/logos/bfd-dark.svg" alt="" style={{ width: 11, height: 11, borderRadius: 2 }} />
-                              BFD
-                            </span>
-                          </nav>
+                          <ClientBreadcrumb  />
                         )}
                         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
                           <img src="/logos/bfd-dark.svg" alt="" style={{ width: 24, height: 24, borderRadius: 5 }} />
@@ -746,28 +748,12 @@ export function PageLayoutsSection() {
 
                             {/* Project: MeetingOS (collapsed) */}
                             <div style={{ borderBottom: "1px solid #F4F4F5" }}>
-                              <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
-                                <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
-                                </div>
-                                <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>MeetingOS</span>
-                                <span style={{ fontSize: 9, color: "#71717A" }}>12 sessions</span>
-                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$32.10</span>
-                              </div>
+                              <CollapsedProjectExample name="MeetingOS" sessions={12} cost="$32.10" />
                             </div>
 
                             {/* Project: BFD Platform (collapsed) */}
                             <div>
-                              <div style={{ display: "flex", alignItems: "center", gap: 6, padding: "8px 14px 8px 34px" }}>
-                                <ChevronRight size={10} strokeWidth={2} style={{ color: "#A1A1AA" }} />
-                                <div style={{ width: 18, height: 18, borderRadius: 4, background: "#18181B", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                                  <img src="/logos/bfd-light.svg" alt="" style={{ width: 24, height: "auto" }} />
-                                </div>
-                                <span style={{ fontSize: 11, fontWeight: 600, color: "#18181B" }}>BFD Platform</span>
-                                <span style={{ fontSize: 9, color: "#71717A" }}>7 sessions</span>
-                                <span style={{ fontSize: 11, fontWeight: 600, fontFamily: "monospace", color: "#18181B", marginLeft: "auto" }}>$23.78</span>
-                              </div>
+                              <CollapsedProjectExample name="BFD Platform" sessions={7} cost="$23.78" />
                             </div>
                           </div>
                         </div>
