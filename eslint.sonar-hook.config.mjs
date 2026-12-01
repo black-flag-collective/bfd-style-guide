@@ -15,5 +15,6 @@ const languageOptions = { parser, globals: { ...globals.browser, ...globals.node
 export default [
   { ignores: ["**/node_modules/**", "convex/_generated/**", "dist/**", ".quality-os/vendor/**", ".quality-os/tooling/**"] },
   { files: ["**/*.{ts,tsx,mts,cts}"], languageOptions, plugins: { sonarjs }, rules: rulesFor("typescript") },
-  { files: ["**/*.{js,jsx,mjs,cjs}"], languageOptions, plugins: { sonarjs }, rules: rulesFor("javascript") },
+  { files: ["**/*.{js,jsx,mjs}"], languageOptions, plugins: { sonarjs }, rules: rulesFor("javascript") },
+  { files: ["**/*.cjs"], languageOptions: { ...languageOptions, sourceType: "commonjs" }, plugins: { sonarjs }, rules: rulesFor("javascript") },
 ];

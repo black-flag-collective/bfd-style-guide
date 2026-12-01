@@ -13,7 +13,7 @@
     "sonar:rules": "node .quality-os/vendor/sonar-local.mjs rules",
     "sonar:rules:check": "node .quality-os/vendor/sonar-local.mjs rules --check",
     "sonar:local": "node scripts/sonar-local.mjs",
-    "prepare": "husky"
+    "prepare": "husky || true"
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",
