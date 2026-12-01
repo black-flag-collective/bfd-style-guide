@@ -1,0 +1,5 @@
+{
+  "host": "https://sonarqube.blackflag.design",
+  "baseRef": "origin/staging",
+  "referenceBranch": "staging"
+}

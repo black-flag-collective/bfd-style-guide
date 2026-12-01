@@ -9,7 +9,11 @@
     "preview": "astro preview --port 4350",
     "$check": "`npm run check` runs the full quality-gate pipeline under scripts/check-budget.mjs (90s local / 300s CI ceiling). The actual chain lives in `check:pipeline`.",
     "check": "node scripts/check-budget.mjs",
-    "check:pipeline": "astro check"
+    "check:pipeline": "astro check",
+    "sonar:rules": "node .quality-os/vendor/sonar-local.mjs rules",
+    "sonar:rules:check": "node .quality-os/vendor/sonar-local.mjs rules --check",
+    "sonar:local": "node scripts/sonar-local.mjs",
+    "prepare": "node scripts/husky/install.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^4.4.2",
@@ -28,6 +32,11 @@
     "@tailwindcss/vite": "^4.1.18",
     "@types/react": "^18.3.11",
     "@types/react-dom": "^18.3.1",
+    "@typescript-eslint/parser": "8.74.0",
+    "eslint": "9.39.1",
+    "eslint-plugin-sonarjs": "4.2.2",
+    "globals": "17.14.0",
+    "husky": "9.1.7",
     "tailwindcss": "^4.1.18",
     "typescript": "5.6.3"
   }
