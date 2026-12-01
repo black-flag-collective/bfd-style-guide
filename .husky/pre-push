@@ -1,0 +1,14 @@
+#!/usr/bin/env sh
+if [ "${HUSKY:-1}" = "0" ]; then
+  exit 0
+fi
+
+husky_user_init="${XDG_CONFIG_HOME:-$HOME/.config}/husky/init.sh"
+if [ -f "$husky_user_init" ]; then
+  . "$husky_user_init"
+fi
+
+repo_root="$(git rev-parse --show-toplevel 2>/dev/null || pwd)"
+cd "$repo_root" || exit 1
+
+sh scripts/husky/pre-push.sh

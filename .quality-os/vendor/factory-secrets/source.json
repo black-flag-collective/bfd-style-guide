@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/black-flag-collective/bfd-plugins",
+  "revision": "254f9f571fddf49dbe3421b4bdf8c96e92b7d71d",
+  "path": "shared/factory-secrets",
+  "policyVersion": "1.0.22",
+  "files": {
+    "factory-secrets.mjs": "57e5ec45d43e435fc5165b2f53f51c19ff3b4390ab74aa65b3e26eb787965da4",
+    "factory-secrets.d.mts": "01a37b1a7c10eb6c6e10083031eef461b9d233853a6ddeed04e0f8baf1ab2b9b"
+  }
+}
