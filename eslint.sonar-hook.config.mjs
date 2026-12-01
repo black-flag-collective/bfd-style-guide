@@ -14,7 +14,8 @@ function rulesFor(language) {
 const languageOptions = { parser, globals: { ...globals.browser, ...globals.node }, sourceType: "module", ecmaVersion: "latest" };
 export default [
   { ignores: ["**/node_modules/**", "convex/_generated/**", "dist/**", ".quality-os/vendor/**", ".quality-os/tooling/**"] },
-  { files: ["**/*.{ts,tsx,mts,cts}"], languageOptions, plugins: { sonarjs }, rules: rulesFor("typescript") },
+  { files: ["**/*.{ts,tsx,mts}"], languageOptions, plugins: { sonarjs }, rules: rulesFor("typescript") },
+  { files: ["**/*.cts"], languageOptions: { ...languageOptions, sourceType: "commonjs" }, plugins: { sonarjs }, rules: rulesFor("typescript") },
   { files: ["**/*.{js,jsx,mjs}"], languageOptions, plugins: { sonarjs }, rules: rulesFor("javascript") },
   { files: ["**/*.cjs"], languageOptions: { ...languageOptions, sourceType: "commonjs" }, plugins: { sonarjs }, rules: rulesFor("javascript") },
 ];
